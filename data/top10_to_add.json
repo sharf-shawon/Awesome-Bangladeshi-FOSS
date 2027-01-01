@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-04-23T10:19:39.512042+00:00",
-  "input_candidate_count": 442,
-  "skipped_count": 344,
+  "generated_at": "2027-01-01T10:49:29.357131+00:00",
+  "input_candidate_count": 433,
+  "skipped_count": 328,
   "config": {
     "minimum_stars": 10,
     "user_search_query": "location:Bangladesh",
@@ -47,30 +47,76 @@
     "min_discovery_issues": 3
   },
   "selected_count": 10,
-  "proposed_count": 98,
+  "proposed_count": 105,
   "proposed": [
     {
-      "full_name": "FunctionError/PiratesTv",
-      "name": "PiratesTv",
-      "html_url": "https://github.com/FunctionError/PiratesTv",
-      "description": "📢 This project is not maintained anymore 📢",
-      "category": "Awesome Lists & Resource Collections",
+      "full_name": "ferdousmikdad/Mikuda",
+      "name": "Mikuda",
+      "html_url": "https://github.com/ferdousmikdad/Mikuda",
+      "description": "Free, open-source OpenAI Skydive alternative for Windows: a desktop voice assistant that clicks and types for you. Works with Claude, Codex (ChatGPT plan), Gemini or a local model. Written in Rust.",
+      "category": "Developer Tools & Libraries",
       "license": {
-        "key": "agpl-3.0",
-        "spdx_id": "AGPL-3.0"
+        "key": "mit",
+        "spdx_id": "MIT"
       },
-      "stars": 116,
-      "forks": 42,
-      "updated_at": "2026-04-23T10:14:15Z",
-      "source": "github_repo_search:bangladesh in:name,description,readme",
-      "owner_location": "192.186.88.1",
+      "stars": 74,
+      "forks": 20,
+      "updated_at": "2026-12-31T00:57:13Z",
+      "source": "github_repo_search:topic:bangla",
+      "owner_location": "Dahaka, Bangladesh",
       "ai_scores": {
         "relevance": 4.5,
-        "usefulness": 3.27,
-        "maturity": 2.35
+        "usefulness": 2.99,
+        "maturity": 2.17
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 3.6395
+      "rank_score": 3.4425
+    },
+    {
+      "full_name": "sakhadib/Awesome-Bangla-NLP-Papers",
+      "name": "Awesome-Bangla-NLP-Papers",
+      "html_url": "https://github.com/sakhadib/Awesome-Bangla-NLP-Papers",
+      "description": "The Central Hub for Bangla NLP Resources and Connections",
+      "category": "Awesome Lists & Resource Collections",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 54,
+      "forks": 7,
+      "updated_at": "2026-12-31T14:16:47Z",
+      "source": "github_repo_search:bangla in:name,description,readme,github_repo_search:topic:bangla,github_repo_search:bangladesh in:name,description,readme",
+      "owner_location": "Bangladesh",
+      "ai_scores": {
+        "relevance": 4.5,
+        "usefulness": 2.86,
+        "maturity": 2.06
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 3.342
+    },
+    {
+      "full_name": "SahinurDEV/SahinurDEV",
+      "name": "SahinurDEV",
+      "html_url": "https://github.com/SahinurDEV/SahinurDEV",
+      "description": "Profile README for Sahinur Islam (SahinurDEV)",
+      "category": "Other FOSS Projects",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 25,
+      "forks": 14,
+      "updated_at": "2026-11-06T20:41:11Z",
+      "source": "github_repo_search:topic:bangladesh",
+      "owner_location": "Rangpur, Bangladesh",
+      "ai_scores": {
+        "relevance": 4.5,
+        "usefulness": 2.67,
+        "maturity": 2.12
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 3.2695
     },
     {
       "full_name": "htr-tech/zphisher",
@@ -82,57 +128,11 @@
         "key": "gpl-3.0",
         "spdx_id": "GPL-3.0"
       },
-      "stars": 15802,
-      "forks": 5959,
-      "updated_at": "2026-04-23T09:34:00Z",
+      "stars": 17665,
+      "forks": 6529,
+      "updated_at": "2027-01-01T05:50:19Z",
       "source": "github_user_location:htr-tech",
       "owner_location": "Dhaka, Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 4.5,
-        "maturity": 3.5
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 3.225
-    },
-    {
-      "full_name": "codewithsadee/vcard-personal-portfolio",
-      "name": "vcard-personal-portfolio",
-      "html_url": "https://github.com/codewithsadee/vcard-personal-portfolio",
-      "description": "vCard is a fully responsive personal portfolio website, responsive for all devices.",
-      "category": "Web Applications",
-      "license": {
-        "key": "mit",
-        "spdx_id": "MIT"
-      },
-      "stars": 7783,
-      "forks": 4244,
-      "updated_at": "2026-04-23T08:14:04Z",
-      "source": "github_user_location:codewithsadee",
-      "owner_location": "Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 4.5,
-        "maturity": 3.5
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 3.225
-    },
-    {
-      "full_name": "codewithsadee/grilli",
-      "name": "grilli",
-      "html_url": "https://github.com/codewithsadee/grilli",
-      "description": "Grilli is a fully responsive restaurant website, Responsive for all devices, build using HTML, CSS, and JavaScript.",
-      "category": "Web Applications",
-      "license": {
-        "key": "mit",
-        "spdx_id": "MIT"
-      },
-      "stars": 541,
-      "forks": 290,
-      "updated_at": "2026-04-22T17:12:33Z",
-      "source": "github_user_location:codewithsadee",
-      "owner_location": "Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
         "usefulness": 4.5,
@@ -151,9 +151,9 @@
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 2815,
-      "forks": 590,
-      "updated_at": "2026-04-01T17:12:20Z",
+      "stars": 2794,
+      "forks": 583,
+      "updated_at": "2026-12-22T10:34:55Z",
       "source": "github_user_location:KasRoudra",
       "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
@@ -162,76 +162,145 @@
         "maturity": 3.5
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 3.224
+      "rank_score": 3.225
     },
     {
-      "full_name": "bauripalash/pankti",
-      "name": "pankti",
-      "html_url": "https://github.com/bauripalash/pankti",
-      "description": "Pankti Programming Language, A Practical Bengali Programming Language",
+      "full_name": "KasRoudra/CamHacker",
+      "name": "CamHacker",
+      "html_url": "https://github.com/KasRoudra/CamHacker",
+      "description": "Camera phishing tool. If anyone opens link generated by CamHacker and permits camera access his/her photo will be captured!",
       "category": "Other FOSS Projects",
       "license": {
-        "key": "mpl-2.0",
-        "spdx_id": "MPL-2.0"
-      },
-      "stars": 15,
-      "forks": 2,
-      "updated_at": "2026-04-22T12:51:59Z",
-      "source": "github_repo_search:topic:bangla",
-      "owner_location": "India",
-      "ai_scores": {
-        "relevance": 4.5,
-        "usefulness": 2.6,
-        "maturity": 2.02
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 3.204
-    },
-    {
-      "full_name": "SagarBiswas-MultiHAT/infosec-vocabulary",
-      "name": "infosec-vocabulary",
-      "html_url": "https://github.com/SagarBiswas-MultiHAT/infosec-vocabulary",
-      "description": "infosec-vocabulary is a bilingual (English ↔ Bangla) cybersecurity glossary with concise definitions, synonyms, real-world examples, and short educational notes for each term. Alphabetized and workshop‑friendly, it’s ideal for learners, translators, SOC trainees, and security educators; docs-ready and GitHub Pages compatible.",
-      "category": "Awesome Lists & Resource Collections",
-      "license": {
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 16,
-      "forks": 0,
-      "updated_at": "2026-03-30T04:19:54Z",
-      "source": "github_repo_search:topic:bangla",
-      "owner_location": "Dhaka, Bangladesh.",
-      "ai_scores": {
-        "relevance": 4.5,
-        "usefulness": 2.61,
-        "maturity": 2.0
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 3.2005
-    },
-    {
-      "full_name": "hasinhayder/hydra",
-      "name": "hydra",
-      "html_url": "https://github.com/hasinhayder/hydra",
-      "description": "Hydra is a zero-config API boilerplate with Laravel 10x + Laravel Sanctum that comes with an excellent user and role management API out of the box",
-      "category": "Developer Tools & Libraries",
-      "license": {
-        "key": "mit",
-        "spdx_id": "MIT"
-      },
-      "stars": 936,
-      "forks": 163,
-      "updated_at": "2026-04-16T08:09:57Z",
-      "source": "github_user_location:hasinhayder",
+      "stars": 1110,
+      "forks": 183,
+      "updated_at": "2026-12-21T10:02:08Z",
+      "source": "github_user_location:KasRoudra",
       "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
         "usefulness": 4.5,
-        "maturity": 3.36
+        "maturity": 3.5
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 3.197
+      "rank_score": 3.225
+    },
+    {
+      "full_name": "KasRoudra/MaxPhisher",
+      "name": "MaxPhisher",
+      "html_url": "https://github.com/KasRoudra/MaxPhisher",
+      "description": "A python phishing script for login phishing, image phishing video phishing and many more",
+      "category": "Other FOSS Projects",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 984,
+      "forks": 206,
+      "updated_at": "2026-12-18T13:53:52Z",
+      "source": "github_user_location:KasRoudra",
+      "owner_location": "Dhaka, Bangladesh",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 4.5,
+        "maturity": 3.5
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 3.225
+    },
+    {
+      "full_name": "codewithsadee/grilli",
+      "name": "grilli",
+      "html_url": "https://github.com/codewithsadee/grilli",
+      "description": "Grilli is a fully responsive restaurant website, Responsive for all devices, build using HTML, CSS, and JavaScript.",
+      "category": "Web Applications",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 589,
+      "forks": 319,
+      "updated_at": "2026-12-29T08:47:46Z",
+      "source": "github_user_location:codewithsadee",
+      "owner_location": "Bangladesh",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 4.5,
+        "maturity": 3.5
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 3.225
+    },
+    {
+      "full_name": "itsmebillah/headquarter",
+      "name": "headquarter",
+      "html_url": "https://github.com/itsmebillah/headquarter",
+      "description": "Headquarter by B-Tech: manage Muse, ChatGPT, Gemini, Claude and more AI accounts in one app. Group chat, manager AI, PC control, sync across devices.",
+      "category": "Mobile Apps",
+      "license": {
+        "key": "apache-2.0",
+        "spdx_id": "Apache-2.0"
+      },
+      "stars": 11,
+      "forks": 11,
+      "updated_at": "2027-01-01T09:50:33Z",
+      "source": "github_repo_search:topic:bangladesh",
+      "owner_location": "Dhaka, Bangladesh",
+      "ai_scores": {
+        "relevance": 4.5,
+        "usefulness": 2.57,
+        "maturity": 2.09
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 3.2155
+    },
+    {
+      "full_name": "jummania/Bangladesh-Geo",
+      "name": "Bangladesh-Geo",
+      "html_url": "https://github.com/jummania/Bangladesh-Geo",
+      "description": "Bangladesh Geo — 90,049 villages, divisions, districts, upazilas, unions, thanas, postcodes and mass graves, plus mouzas, rivers, schools, hospitals, banks, hatbazars and more: 359,482 records across 42 tables. Bilingual relational dataset with free API and UI.",
+      "category": "Awesome Lists & Resource Collections",
+      "license": {
+        "key": "apache-2.0",
+        "spdx_id": "Apache-2.0"
+      },
+      "stars": 14,
+      "forks": 5,
+      "updated_at": "2026-12-29T08:22:42Z",
+      "source": "github_repo_search:topic:bangladesh",
+      "owner_location": "Dhaka, Bangladesh",
+      "ai_scores": {
+        "relevance": 4.5,
+        "usefulness": 2.59,
+        "maturity": 2.04
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 3.2075
+    },
+    {
+      "full_name": "muhib-karim/Rambler-Bangla",
+      "name": "Rambler-Bangla",
+      "html_url": "https://github.com/muhib-karim/Rambler-Bangla",
+      "description": "Voice-first Bangla typing for Gboard 18.5.4 — private on-device dictation, floating Voice Orb, smart Bangla layouts, and everyday keyboard tools. Install via signed APK, Morphe, or Obtainium.",
+      "category": "Mobile Apps",
+      "license": {
+        "key": "gpl-3.0",
+        "spdx_id": "GPL-3.0"
+      },
+      "stars": 18,
+      "forks": 0,
+      "updated_at": "2026-12-29T21:48:20Z",
+      "source": "github_repo_search:topic:bangla",
+      "owner_location": "",
+      "ai_scores": {
+        "relevance": 4.5,
+        "usefulness": 2.62,
+        "maturity": 2.0
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 3.207
     },
     {
       "full_name": "JubayerRiyad/Coursera-HTML-CSS-and-JavaScript-for-Web-Developers",
@@ -243,9 +312,9 @@
         "key": "gpl-3.0",
         "spdx_id": "GPL-3.0"
       },
-      "stars": 16,
+      "stars": 17,
       "forks": 0,
-      "updated_at": "2025-01-11T01:51:33Z",
+      "updated_at": "2026-12-04T08:52:07Z",
       "source": "github_user_location:JubayerRiyad",
       "owner_location": "Bangladesh",
       "ai_scores": {
@@ -254,7 +323,7 @@
         "maturity": 2.0
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 3.1885
+      "rank_score": 3.2025
     },
     {
       "full_name": "hasancse91/android-course-v2",
@@ -277,7 +346,30 @@
         "maturity": 2.05
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 3.188
+      "rank_score": 3.182
+    },
+    {
+      "full_name": "shahriar0999/Dhaka-RealEstate-Prediction-End-to-End",
+      "name": "Dhaka-RealEstate-Prediction-End-to-End",
+      "html_url": "https://github.com/shahriar0999/Dhaka-RealEstate-Prediction-End-to-End",
+      "description": "This project focuses on building an end-to-end machine learning pipeline to predict house prices and rent prices in Dhaka, the capital of Bangladesh.",
+      "category": "Developer Tools & Libraries",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 10,
+      "forks": 0,
+      "updated_at": "2026-08-27T21:46:46Z",
+      "source": "github_user_location:shahriar0999",
+      "owner_location": "Bangladesh",
+      "ai_scores": {
+        "relevance": 4.5,
+        "usefulness": 2.57,
+        "maturity": 2.0
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 3.1795
     },
     {
       "full_name": "hasancse91/flutter_getx_template",
@@ -289,41 +381,18 @@
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 448,
-      "forks": 156,
-      "updated_at": "2026-04-17T00:30:59Z",
+      "stars": 442,
+      "forks": 153,
+      "updated_at": "2026-12-12T05:39:37Z",
       "source": "github_user_location:hasancse91",
       "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
         "usefulness": 4.5,
-        "maturity": 3.3
+        "maturity": 3.27
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 3.185
-    },
-    {
-      "full_name": "MAHADI-143/MAHADI-PRO",
-      "name": "MAHADI-PRO",
-      "html_url": "https://github.com/MAHADI-143/MAHADI-PRO",
-      "description": "All In One Bangladeshi All Sim Facebook Cloner Tools [6-7-8-9-10-11]",
-      "category": "Other FOSS Projects",
-      "license": {
-        "key": "apache-2.0",
-        "spdx_id": "Apache-2.0"
-      },
-      "stars": 10,
-      "forks": 2,
-      "updated_at": "2025-10-04T07:46:34Z",
-      "source": "github_user_location:MAHADI-143",
-      "owner_location": "Chittagong,Bangladesh",
-      "ai_scores": {
-        "relevance": 4.5,
-        "usefulness": 2.57,
-        "maturity": 2.02
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 3.1835
+      "rank_score": 3.178
     },
     {
       "full_name": "hasinhayder/tailwind-cards",
@@ -335,9 +404,9 @@
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 599,
+      "stars": 589,
       "forks": 74,
-      "updated_at": "2026-04-18T04:39:41Z",
+      "updated_at": "2026-12-27T20:25:25Z",
       "source": "github_user_location:hasinhayder",
       "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
@@ -349,27 +418,27 @@
       "rank_score": 3.041
     },
     {
-      "full_name": "hasinhayder/banner-designer",
-      "name": "banner-designer",
-      "html_url": "https://github.com/hasinhayder/banner-designer",
-      "description": "Design beautiful banners with this visual banner builder",
+      "full_name": "KasRoudra/VidPhisher",
+      "name": "VidPhisher",
+      "html_url": "https://github.com/KasRoudra/VidPhisher",
+      "description": "VidPhisher is a camera phishing tool that allows you to capture video/audio of a device just by links. The author is not responsible for any misuse of it",
       "category": "Other FOSS Projects",
       "license": {
-        "key": "mit",
-        "spdx_id": "MIT"
+        "key": "gpl-3.0",
+        "spdx_id": "GPL-3.0"
       },
-      "stars": 272,
-      "forks": 78,
-      "updated_at": "2026-04-16T08:08:34Z",
-      "source": "github_user_location:hasinhayder",
+      "stars": 316,
+      "forks": 56,
+      "updated_at": "2026-12-21T10:02:08Z",
+      "source": "github_user_location:KasRoudra",
       "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
-        "usefulness": 4.31,
-        "maturity": 2.65
+        "usefulness": 4.5,
+        "maturity": 2.47
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 3.0045
+      "rank_score": 2.989
     },
     {
       "full_name": "codewithsadee/wren",
@@ -381,87 +450,87 @@
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 228,
-      "forks": 102,
-      "updated_at": "2026-04-17T16:43:56Z",
+      "stars": 229,
+      "forks": 101,
+      "updated_at": "2026-12-26T03:46:01Z",
       "source": "github_user_location:codewithsadee",
       "owner_location": "Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
-        "usefulness": 4.02,
-        "maturity": 2.85
+        "usefulness": 4.03,
+        "maturity": 2.84
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.975
+      "rank_score": 2.9755
+    },
+    {
+      "full_name": "NHTanvir/awesome-remote-mcp-servers",
+      "name": "awesome-remote-mcp-servers",
+      "html_url": "https://github.com/NHTanvir/awesome-remote-mcp-servers",
+      "description": "awesome-remote-mcp-servers is a curated list of hosted remote MCP servers: endpoint, transport and auth per entry, each probed weekly against the MCP spec",
+      "category": "Awesome Lists & Resource Collections",
+      "license": {
+        "key": "cc0-1.0",
+        "spdx_id": "CC0-1.0"
+      },
+      "stars": 216,
+      "forks": 113,
+      "updated_at": "2026-12-31T21:37:09Z",
+      "source": "github_user_location:NHTanvir",
+      "owner_location": "Dhaka, Bangladesh",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 3.94,
+        "maturity": 2.94
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.973
     },
     {
       "full_name": "hasinhayder/tyro",
       "name": "tyro",
       "html_url": "https://github.com/hasinhayder/tyro",
-      "description": "Tyro is a powerful API Authentication, Authorization, Role & Privilege Management solution for Laravel 12 and 13. Think of it as a Swiss Army knife that handles everything from user authentication and role-based access control to user suspension workflows.",
+      "description": "Tyro is the complete authentication, roles & privileges package for Laravel 12 & 13: a modern RBAC/ACL solution built on Laravel Sanctum, with a fantastic CLI that manages everything for you.",
       "category": "Developer Tools & Libraries",
       "license": {
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 674,
-      "forks": 49,
-      "updated_at": "2026-04-23T05:00:31Z",
+      "stars": 685,
+      "forks": 48,
+      "updated_at": "2027-01-01T02:59:20Z",
       "source": "github_user_location:hasinhayder",
       "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
         "usefulness": 4.5,
-        "maturity": 2.41
+        "maturity": 2.4
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.968
-    },
-    {
-      "full_name": "codewithsadee/julia-portfolio",
-      "name": "julia-portfolio",
-      "html_url": "https://github.com/codewithsadee/julia-portfolio",
-      "description": "A fully responsive personal portfolio website, Responsive for all devices, build using HTML, CSS, and JavaScript.",
-      "category": "Web Applications",
-      "license": {
-        "key": "mit",
-        "spdx_id": "MIT"
-      },
-      "stars": 251,
-      "forks": 73,
-      "updated_at": "2026-04-22T13:49:18Z",
-      "source": "github_user_location:codewithsadee",
-      "owner_location": "Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 4.17,
-        "maturity": 2.61
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 2.9555
+      "rank_score": 2.965
     },
     {
       "full_name": "hasinhayder/tyro-dashboard",
       "name": "tyro-dashboard",
       "html_url": "https://github.com/hasinhayder/tyro-dashboard",
-      "description": "Powerful dashboard for Laravel 12 and 13, with profile, user, role and privilege management using tyro and tyro-login package.",
-      "category": "Developer Tools & Libraries",
+      "description": "Powerful and feature-rich dashboard for Laravel 13 and 12. Comes with complete authentication, user management, roles and privilege management, media management and dynamic CRUD",
+      "category": "Web Applications",
       "license": {
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 525,
-      "forks": 21,
-      "updated_at": "2026-04-21T05:35:21Z",
+      "stars": 567,
+      "forks": 33,
+      "updated_at": "2026-12-29T08:49:42Z",
       "source": "github_user_location:hasinhayder",
       "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
         "usefulness": 4.5,
-        "maturity": 2.17
+        "maturity": 2.27
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.885
+      "rank_score": 2.92
     },
     {
       "full_name": "KRTirtho/flemozi",
@@ -473,41 +542,64 @@
         "key": "gpl-3.0",
         "spdx_id": "GPL-3.0"
       },
-      "stars": 308,
-      "forks": 11,
-      "updated_at": "2026-04-20T14:42:39Z",
+      "stars": 333,
+      "forks": 19,
+      "updated_at": "2026-12-27T04:30:45Z",
       "source": "github_user_location:KRTirtho",
       "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
         "usefulness": 4.5,
-        "maturity": 2.09
+        "maturity": 2.16
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.857
+      "rank_score": 2.881
     },
     {
-      "full_name": "hasinhayder/tyro-login",
-      "name": "tyro-login",
-      "html_url": "https://github.com/hasinhayder/tyro-login",
-      "description": "Powerful authentication system for Laravel 12 and 13 - Login, Registration, Forget Password, Email Verification, OTP, TOTP, Captcha, Brute Force Lockout, 5 Layouts, Dark & Light Themes, Email templates, Fully Configurable, Social Login. Comes with Excellent Documentation.",
-      "category": "Other FOSS Projects",
+      "full_name": "codewithsadee/music-player",
+      "name": "music-player",
+      "html_url": "https://github.com/codewithsadee/music-player",
+      "description": "A fully responsive web music player using vanilla javascript, Responsive for all devices, build using html, css, and javascript.",
+      "category": "Web Applications",
       "license": {
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 244,
-      "forks": 25,
-      "updated_at": "2026-04-21T17:24:40Z",
-      "source": "github_user_location:hasinhayder",
+      "stars": 203,
+      "forks": 74,
+      "updated_at": "2026-12-09T00:31:01Z",
+      "source": "github_user_location:codewithsadee",
+      "owner_location": "Bangladesh",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 3.85,
+        "maturity": 2.62
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.8785
+    },
+    {
+      "full_name": "NHTanvir/wp-pond",
+      "name": "wp-pond",
+      "html_url": "https://github.com/NHTanvir/wp-pond",
+      "description": "Free, open-source LocalWP alternative for local WordPress development without Docker. A desktop app for Linux and Windows (beta): per-site PHP 5.2–8.x, MySQL or MariaDB, nginx (or Apache on Linux), optional HTTPS on .local domains, one-click admin login, Adminer and Mailpit. Built with Rust + Tauri.",
+      "category": "Developer Tools & Libraries",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 356,
+      "forks": 6,
+      "updated_at": "2026-12-31T21:36:53Z",
+      "source": "github_user_location:NHTanvir",
       "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
-        "usefulness": 4.13,
-        "maturity": 2.21
+        "usefulness": 4.5,
+        "maturity": 2.05
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.8055
+      "rank_score": 2.842
     },
     {
       "full_name": "KasRoudra/IP-Tracker",
@@ -519,18 +611,41 @@
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 201,
-      "forks": 38,
-      "updated_at": "2026-04-19T01:26:58Z",
+      "stars": 233,
+      "forks": 42,
+      "updated_at": "2026-12-29T08:18:41Z",
       "source": "github_user_location:KasRoudra",
       "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
-        "usefulness": 3.84,
-        "maturity": 2.32
+        "usefulness": 4.05,
+        "maturity": 2.35
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.771
+      "rank_score": 2.8345
+    },
+    {
+      "full_name": "hasinhayder/tyro-login",
+      "name": "tyro-login",
+      "html_url": "https://github.com/hasinhayder/tyro-login",
+      "description": "Powerful authentication system for Laravel 12 and 13 - Login, Registration, Forget Password, Email Verification, OTP, TOTP, Captcha, Brute Force Lockout, 5 Layouts, Dark & Light Themes, Email templates, Fully Configurable, Social Login. Comes with Excellent Documentation.",
+      "category": "Other FOSS Projects",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 252,
+      "forks": 26,
+      "updated_at": "2026-12-19T03:34:38Z",
+      "source": "github_user_location:hasinhayder",
+      "owner_location": "Dhaka, Bangladesh",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 4.18,
+        "maturity": 2.22
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.821
     },
     {
       "full_name": "htr-tech/PyObfuscate",
@@ -542,156 +657,64 @@
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 174,
-      "forks": 66,
-      "updated_at": "2026-04-16T09:31:25Z",
+      "stars": 181,
+      "forks": 62,
+      "updated_at": "2026-11-30T15:57:13Z",
       "source": "github_user_location:htr-tech",
       "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
-        "usefulness": 3.66,
-        "maturity": 2.55
+        "usefulness": 3.71,
+        "maturity": 2.52
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.7795
+    },
+    {
+      "full_name": "NHTanvir/awesome-no-signup-tools",
+      "name": "awesome-no-signup-tools",
+      "html_url": "https://github.com/NHTanvir/awesome-no-signup-tools",
+      "description": "awesome-no-signup-tools is a curated list of free browser tools that work without an account: no signup, no login, no paywall, links checked weekly",
+      "category": "Awesome Lists & Resource Collections",
+      "license": {
+        "key": "cc0-1.0",
+        "spdx_id": "CC0-1.0"
+      },
+      "stars": 195,
+      "forks": 43,
+      "updated_at": "2027-01-01T05:36:54Z",
+      "source": "github_user_location:NHTanvir",
+      "owner_location": "Dhaka, Bangladesh",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 3.8,
+        "maturity": 2.36
       },
       "ai_notes": "heuristic fallback",
       "rank_score": 2.768
     },
     {
-      "full_name": "me-shaon/laravel-request-analytics",
-      "name": "laravel-request-analytics",
-      "html_url": "https://github.com/me-shaon/laravel-request-analytics",
-      "description": "Simple request data analytics package for Laravel projects",
-      "category": "Developer Tools & Libraries",
-      "license": {
-        "key": "mit",
-        "spdx_id": "MIT"
-      },
-      "stars": 209,
-      "forks": 26,
-      "updated_at": "2026-04-21T10:19:36Z",
-      "source": "github_user_location:me-shaon",
-      "owner_location": "Dhaka, Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 3.89,
-        "maturity": 2.22
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 2.7485
-    },
-    {
-      "full_name": "hasinhayder/wpsqlite",
-      "name": "wpsqlite",
-      "html_url": "https://github.com/hasinhayder/wpsqlite",
-      "description": "Quickly provision a fully functional WordPress site with SQLite, with *.wplocal.xyz domain support",
+      "full_name": "codewithsadee/annie",
+      "name": "annie",
+      "html_url": "https://github.com/codewithsadee/annie",
+      "description": "Annie is a fully responsive personal portfolio, Responsive for all devices, build using HTML, CSS, and JavaScript.",
       "category": "Web Applications",
       "license": {
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 207,
-      "forks": 19,
-      "updated_at": "2026-03-30T20:06:38Z",
-      "source": "github_user_location:hasinhayder",
-      "owner_location": "Dhaka, Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 3.88,
-        "maturity": 2.16
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 2.725
-    },
-    {
-      "full_name": "hasinhayder/vue3-icon-picker",
-      "name": "vue3-icon-picker",
-      "html_url": "https://github.com/hasinhayder/vue3-icon-picker",
-      "description": "A fantastic icon picker for Vue3 projects",
-      "category": "Other FOSS Projects",
-      "license": {
-        "key": "mit",
-        "spdx_id": "MIT"
-      },
-      "stars": 201,
-      "forks": 20,
-      "updated_at": "2026-04-01T15:33:52Z",
-      "source": "github_user_location:hasinhayder",
-      "owner_location": "Dhaka, Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 3.84,
-        "maturity": 2.17
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 2.718
-    },
-    {
-      "full_name": "hasinhayder/tailwind-boilerplate",
-      "name": "tailwind-boilerplate",
-      "html_url": "https://github.com/hasinhayder/tailwind-boilerplate",
-      "description": "Tailwind CSS 3 + Vite Boilerplate",
-      "category": "Other FOSS Projects",
-      "license": {
-        "key": "mit",
-        "spdx_id": "MIT"
-      },
-      "stars": 173,
-      "forks": 47,
-      "updated_at": "2026-04-10T19:15:33Z",
-      "source": "github_user_location:hasinhayder",
-      "owner_location": "Dhaka, Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 3.65,
-        "maturity": 2.39
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 2.7085
-    },
-    {
-      "full_name": "KRTirtho/wives",
-      "name": "wives",
-      "html_url": "https://github.com/KRTirtho/wives",
-      "description": "A beautiful, modern & feature-rich Terminal Emulator",
-      "category": "Mobile Apps",
-      "license": {
-        "key": "gpl-3.0",
-        "spdx_id": "GPL-3.0"
-      },
-      "stars": 167,
-      "forks": 14,
-      "updated_at": "2026-04-18T10:19:33Z",
-      "source": "github_user_location:KRTirtho",
-      "owner_location": "Dhaka, Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 3.61,
-        "maturity": 2.12
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 2.5945
-    },
-    {
-      "full_name": "codewithsadee/drew-hays-personal-portfolio",
-      "name": "drew-hays-personal-portfolio",
-      "html_url": "https://github.com/codewithsadee/drew-hays-personal-portfolio",
-      "description": "Drew hays is a fully responsive personal portfolio website, Responsive for all devices, build using HTML, CSS, and JavaScript.",
-      "category": "Web Applications",
-      "license": {
-        "key": "mit",
-        "spdx_id": "MIT"
-      },
-      "stars": 148,
-      "forks": 30,
-      "updated_at": "2026-04-18T05:19:40Z",
+      "stars": 176,
+      "forks": 32,
+      "updated_at": "2026-12-09T00:59:41Z",
       "source": "github_user_location:codewithsadee",
       "owner_location": "Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
-        "usefulness": 3.49,
-        "maturity": 2.25
+        "usefulness": 3.67,
+        "maturity": 2.27
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.5815
+      "rank_score": 2.6745
     },
     {
       "full_name": "codewithsadee/doclab",
@@ -703,110 +726,110 @@
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 126,
-      "forks": 43,
-      "updated_at": "2026-04-22T01:40:53Z",
+      "stars": 137,
+      "forks": 42,
+      "updated_at": "2026-12-11T23:07:10Z",
       "source": "github_user_location:codewithsadee",
       "owner_location": "Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
-        "usefulness": 3.34,
-        "maturity": 2.36
+        "usefulness": 3.41,
+        "maturity": 2.35
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.55
+      "rank_score": 2.5795
     },
     {
-      "full_name": "codewithsadee/unigine",
-      "name": "unigine",
-      "html_url": "https://github.com/codewithsadee/unigine",
-      "description": "Unigine is a fully responsive esports gaming website, Responsive for all devices, build using HTML, CSS, and JavaScript.",
+      "full_name": "md-abu-kayser/javascript-1111-problems",
+      "name": "javascript-1111-problems",
+      "html_url": "https://github.com/md-abu-kayser/javascript-1111-problems",
+      "description": "1111+ JavaScript problems and runnable examples covering fundamentals, advanced language behavior, async programming, runtime concepts, performance, and problem-solving practice.",
+      "category": "Other FOSS Projects",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 155,
+      "forks": 3,
+      "updated_at": "2026-12-29T14:54:24Z",
+      "source": "github_user_location:md-abu-kayser",
+      "owner_location": "Bangladesh",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 3.53,
+        "maturity": 2.02
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.5225
+    },
+    {
+      "full_name": "md-abu-kayser/date-with-you",
+      "name": "date-with-you",
+      "html_url": "https://github.com/md-abu-kayser/date-with-you",
+      "description": "A beautifully designed interactive date invitation experience featuring glassmorphism, smooth animations, dynamic date planning, and a polished multi-step user journey built with HTML, CSS, Tailwind CSS, and JavaScript.",
+      "category": "Other FOSS Projects",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 127,
+      "forks": 2,
+      "updated_at": "2026-12-30T12:12:57Z",
+      "source": "github_user_location:md-abu-kayser",
+      "owner_location": "Bangladesh",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 3.35,
+        "maturity": 2.02
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.4345
+    },
+    {
+      "full_name": "codewithsadee/shoppie",
+      "name": "shoppie",
+      "html_url": "https://github.com/codewithsadee/shoppie",
+      "description": "Shoppie is a fully responsive ecommerce website, Responsive for all devices, build using HTML, CSS, and JavaScript.",
       "category": "Web Applications",
       "license": {
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 102,
-      "forks": 43,
-      "updated_at": "2026-04-19T20:45:44Z",
+      "stars": 105,
+      "forks": 24,
+      "updated_at": "2026-12-15T09:48:53Z",
       "source": "github_user_location:codewithsadee",
       "owner_location": "Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
-        "usefulness": 3.18,
-        "maturity": 2.36
+        "usefulness": 3.2,
+        "maturity": 2.2
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.474
+      "rank_score": 2.427
     },
     {
-      "full_name": "codewithsadee/youdemi",
-      "name": "youdemi",
-      "html_url": "https://github.com/codewithsadee/youdemi",
-      "description": "Youdemi is a fully responsive education website, Responsive for all devices, build using HTML, CSS, and JavaScript.",
+      "full_name": "md-abu-kayser/heartpress",
+      "name": "heartpress",
+      "html_url": "https://github.com/md-abu-kayser/heartpress",
+      "description": "HeartPress - Interactive love-message experience, 1000+ curated romantic messages, Vanilla JS, Offline-capable & Multi-platform",
       "category": "Web Applications",
       "license": {
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 112,
-      "forks": 31,
-      "updated_at": "2026-04-17T16:40:30Z",
-      "source": "github_user_location:codewithsadee",
+      "stars": 124,
+      "forks": 2,
+      "updated_at": "2026-12-29T14:54:32Z",
+      "source": "github_user_location:md-abu-kayser",
       "owner_location": "Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
-        "usefulness": 3.25,
-        "maturity": 2.26
+        "usefulness": 3.33,
+        "maturity": 2.02
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.4715
-    },
-    {
-      "full_name": "rupomsoft/mern-x",
-      "name": "mern-x",
-      "html_url": "https://github.com/rupomsoft/mern-x",
-      "description": "MERN-X is a comprehensive full-stack framework designed to streamline the development of web applications using the popular MERN stack: MongoDB, Express.js, React, and Node.js. Built with simplicity and scalability in mind, MERN-X empowers developers to create robust and efficient applications from end to end",
-      "category": "Web Applications",
-      "license": {
-        "key": "mit",
-        "spdx_id": "MIT"
-      },
-      "stars": 120,
-      "forks": 16,
-      "updated_at": "2026-04-15T18:08:21Z",
-      "source": "github_user_location:rupomsoft",
-      "owner_location": "Dhaka,Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 3.3,
-        "maturity": 2.13
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 2.451
-    },
-    {
-      "full_name": "rupomsoft/MERN-STACK-Series",
-      "name": "MERN-STACK-Series",
-      "html_url": "https://github.com/rupomsoft/MERN-STACK-Series",
-      "description": "Master the MERN stack - MongoDB, Express.js, React, and Node.js - with our comprehensive tutorial series. From setting up your environment to deploying full-stack web applications, we cover everything you need to know. Ideal for developers looking to build modern, scalable web apps. Let's dive into MERN together! 🚀",
-      "category": "Web Applications",
-      "license": {
-        "key": "apache-2.0",
-        "spdx_id": "Apache-2.0"
-      },
-      "stars": 70,
-      "forks": 64,
-      "updated_at": "2025-09-16T01:57:38Z",
-      "source": "github_user_location:rupomsoft",
-      "owner_location": "Dhaka,Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 2.97,
-        "maturity": 2.53
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 2.4275
+      "rank_score": 2.4245
     },
     {
       "full_name": "KasRoudra/k-fuscator",
@@ -818,18 +841,64 @@
         "key": "gpl-3.0",
         "spdx_id": "GPL-3.0"
       },
-      "stars": 83,
+      "stars": 84,
       "forks": 35,
-      "updated_at": "2026-04-22T16:44:58Z",
+      "updated_at": "2026-09-20T14:21:09Z",
       "source": "github_user_location:KasRoudra",
       "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
-        "usefulness": 3.05,
+        "usefulness": 3.06,
         "maturity": 2.29
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.3885
+      "rank_score": 2.39
+    },
+    {
+      "full_name": "md-abu-kayser/professional-typescript-showcase",
+      "name": "professional-typescript-showcase",
+      "html_url": "https://github.com/md-abu-kayser/professional-typescript-showcase",
+      "description": "200 curated TypeScript challenges with fully-commented, idiomatic solutions - interview prep, portfolio-ready, includes demo, tests, and CI.",
+      "category": "Other FOSS Projects",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 109,
+      "forks": 1,
+      "updated_at": "2026-12-29T14:54:36Z",
+      "source": "github_user_location:md-abu-kayser",
+      "owner_location": "Bangladesh",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 3.23,
+        "maturity": 2.01
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.3745
+    },
+    {
+      "full_name": "md-abu-kayser/js-solution-vault",
+      "name": "js-solution-vault",
+      "html_url": "https://github.com/md-abu-kayser/js-solution-vault",
+      "description": "World-class library of 136+ JavaScript & TypeScript problems with clean, tested solutions, interactive examples, and in-depth explanations.",
+      "category": "Developer Tools & Libraries",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 109,
+      "forks": 1,
+      "updated_at": "2026-12-29T14:54:28Z",
+      "source": "github_user_location:md-abu-kayser",
+      "owner_location": "Bangladesh",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 3.23,
+        "maturity": 2.01
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.3745
     },
     {
       "full_name": "hasancse91/Android-CardView-RecyclerView",
@@ -842,7 +911,7 @@
         "spdx_id": "MIT"
       },
       "stars": 80,
-      "forks": 33,
+      "forks": 32,
       "updated_at": "2025-12-17T21:21:47Z",
       "source": "github_user_location:hasancse91",
       "owner_location": "Dhaka, Bangladesh",
@@ -852,30 +921,30 @@
         "maturity": 2.27
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.3695
+      "rank_score": 2.3615
     },
     {
-      "full_name": "me-shaon/js-jsonq",
-      "name": "js-jsonq",
-      "html_url": "https://github.com/me-shaon/js-jsonq",
-      "description": "A simple Javascript Library to Query over Json Data",
-      "category": "Developer Tools & Libraries",
+      "full_name": "codewithsadee/metalink",
+      "name": "metalink",
+      "html_url": "https://github.com/codewithsadee/metalink",
+      "description": "Metalink is a fully responsive nft website, Responsive for all devices, build using HTML, CSS, and JavaScript.",
+      "category": "Web Applications",
       "license": {
-        "key": "cc0-1.0",
-        "spdx_id": "CC0-1.0"
+        "key": "mit",
+        "spdx_id": "MIT"
       },
-      "stars": 93,
-      "forks": 14,
-      "updated_at": "2026-02-05T10:25:48Z",
-      "source": "github_user_location:me-shaon",
-      "owner_location": "Dhaka, Bangladesh",
+      "stars": 71,
+      "forks": 17,
+      "updated_at": "2026-12-11T13:06:52Z",
+      "source": "github_user_location:codewithsadee",
+      "owner_location": "Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
-        "usefulness": 3.12,
-        "maturity": 2.12
+        "usefulness": 2.97,
+        "maturity": 2.14
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.359
+      "rank_score": 2.2975
     },
     {
       "full_name": "KasRoudra/simplecalculator",
@@ -887,87 +956,41 @@
         "key": "gpl-3.0",
         "spdx_id": "GPL-3.0"
       },
-      "stars": 23,
-      "forks": 62,
-      "updated_at": "2026-04-11T06:13:36Z",
+      "stars": 24,
+      "forks": 64,
+      "updated_at": "2026-11-28T11:12:36Z",
       "source": "github_user_location:KasRoudra",
       "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
-        "usefulness": 2.65,
-        "maturity": 2.52
+        "usefulness": 2.66,
+        "maturity": 2.53
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.2785
-    },
-    {
-      "full_name": "KRTirtho/fl-query",
-      "name": "fl-query",
-      "html_url": "https://github.com/KRTirtho/fl-query",
-      "description": "Asynchronous data fetching & data invalidation libraries for Flutter",
-      "category": "Mobile Apps",
-      "license": {
-        "key": "apache-2.0",
-        "spdx_id": "Apache-2.0"
-      },
-      "stars": 68,
-      "forks": 12,
-      "updated_at": "2026-01-31T03:13:07Z",
-      "source": "github_user_location:KRTirtho",
-      "owner_location": "Dhaka, Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 2.95,
-        "maturity": 2.1
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 2.2725
-    },
-    {
-      "full_name": "mrhm-dev/mdx-craft",
-      "name": "mdx-craft",
-      "html_url": "https://github.com/mrhm-dev/mdx-craft",
-      "description": "",
-      "category": "Other FOSS Projects",
-      "license": {
-        "key": "mit",
-        "spdx_id": "MIT"
-      },
-      "stars": 59,
-      "forks": 16,
-      "updated_at": "2026-03-14T04:54:02Z",
-      "source": "github_user_location:mrhm-dev",
-      "owner_location": "Dhaka, Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 2.89,
-        "maturity": 2.13
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 2.2555
+      "rank_score": 2.286
     },
     {
       "full_name": "hasinhayder/tyro-checkpoint",
       "name": "tyro-checkpoint",
       "html_url": "https://github.com/hasinhayder/tyro-checkpoint",
-      "description": "Git-like checkpoints for Laravel SQLite Database. Instant snapshots, restore, lock & add notes. No more migrate & re-seeding again and again.",
+      "description": "Git-like checkpoints for Laravel SQLite Database and MySQL. Instant snapshots, restore, lock & add notes. No more migrate & re-seeding again and again.",
       "category": "Other FOSS Projects",
       "license": {
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 70,
-      "forks": 3,
-      "updated_at": "2026-04-11T02:01:05Z",
+      "stars": 77,
+      "forks": 2,
+      "updated_at": "2026-12-27T17:31:06Z",
       "source": "github_user_location:hasinhayder",
       "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
-        "usefulness": 2.97,
+        "usefulness": 3.01,
         "maturity": 2.02
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.2545
+      "rank_score": 2.2745
     },
     {
       "full_name": "hasinhayder/storyteller-astro",
@@ -979,18 +1002,110 @@
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 59,
-      "forks": 12,
-      "updated_at": "2026-04-14T03:19:23Z",
+      "stars": 62,
+      "forks": 13,
+      "updated_at": "2026-12-19T03:35:05Z",
       "source": "github_user_location:hasinhayder",
       "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
-        "usefulness": 2.89,
-        "maturity": 2.1
+        "usefulness": 2.91,
+        "maturity": 2.11
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.2455
+      "rank_score": 2.2585
+    },
+    {
+      "full_name": "md-abu-kayser/md-abu-kayser",
+      "name": "md-abu-kayser",
+      "html_url": "https://github.com/md-abu-kayser/md-abu-kayser",
+      "description": "Kayser | Full-Stack Engineer building scalable, AI-powered web applications with TypeScript, React, Next.js, Node.js, and Go. Open to remote opportunities across the US, Canada, and Europe.",
+      "category": "Web Applications",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 67,
+      "forks": 5,
+      "updated_at": "2026-12-29T14:54:20Z",
+      "source": "github_user_location:md-abu-kayser",
+      "owner_location": "Bangladesh",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 2.95,
+        "maturity": 2.04
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.2525
+    },
+    {
+      "full_name": "mrhm-dev/mdx-craft",
+      "name": "mdx-craft",
+      "html_url": "https://github.com/mrhm-dev/mdx-craft",
+      "description": "",
+      "category": "Other FOSS Projects",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 57,
+      "forks": 16,
+      "updated_at": "2026-08-23T15:49:01Z",
+      "source": "github_user_location:mrhm-dev",
+      "owner_location": "Dhaka, Bangladesh",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 2.88,
+        "maturity": 2.13
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.248
+    },
+    {
+      "full_name": "sabbir-noyon/cpp-solutions",
+      "name": "cpp-solutions",
+      "html_url": "https://github.com/sabbir-noyon/cpp-solutions",
+      "description": "",
+      "category": "Other FOSS Projects",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 53,
+      "forks": 7,
+      "updated_at": "2026-12-31T23:52:44Z",
+      "source": "github_user_location:sabbir-noyon",
+      "owner_location": "Dhaka, Bangladesh",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 2.85,
+        "maturity": 2.06
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.2125
+    },
+    {
+      "full_name": "zonayedpca/DevTop",
+      "name": "DevTop",
+      "html_url": "https://github.com/zonayedpca/DevTop",
+      "description": "An essential desktop 🖥️ tool for the developers  👨‍💻. Easy access to the necessary tools 🛠️ like copy-paste 📋 history, gist 👨 💻 manager , short-link 🔗 manager, todos 📝, bookmarks 🔖 and many more to come ⌛, just one click 🖱️ away! Supported in all the major platform. ⬇Download Now",
+      "category": "Developer Tools & Libraries",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 54,
+      "forks": 6,
+      "updated_at": "2026-11-21T11:14:50Z",
+      "source": "github_user_location:zonayedpca",
+      "owner_location": "Dhaka, Bangladesh",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 2.86,
+        "maturity": 2.05
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.212
     },
     {
       "full_name": "KasRoudra/oh-my-shell",
@@ -1013,30 +1128,7 @@
         "maturity": 2.08
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.2165
-    },
-    {
-      "full_name": "zonayedpca/DevTop",
-      "name": "DevTop",
-      "html_url": "https://github.com/zonayedpca/DevTop",
-      "description": "An essential desktop 🖥️ tool for the developers  👨‍💻. Easy access to the necessary tools 🛠️ like copy-paste 📋 history, gist 👨 💻 manager , short-link 🔗 manager, todos 📝, bookmarks 🔖 and many more to come ⌛, just one click 🖱️ away! Supported in all the major platform. ⬇Download Now",
-      "category": "Developer Tools & Libraries",
-      "license": {
-        "key": "mit",
-        "spdx_id": "MIT"
-      },
-      "stars": 57,
-      "forks": 5,
-      "updated_at": "2025-11-23T09:39:45Z",
-      "source": "github_user_location:zonayedpca",
-      "owner_location": "Dhaka, Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 2.88,
-        "maturity": 2.04
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 2.216
+      "rank_score": 2.2095
     },
     {
       "full_name": "KasRoudra/supremeFolio",
@@ -1048,18 +1140,18 @@
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 52,
+      "stars": 54,
       "forks": 5,
-      "updated_at": "2026-02-27T18:35:38Z",
+      "updated_at": "2026-11-19T11:47:25Z",
       "source": "github_user_location:KasRoudra",
       "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
-        "usefulness": 2.85,
+        "usefulness": 2.86,
         "maturity": 2.04
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.2035
+      "rank_score": 2.209
     },
     {
       "full_name": "KRTirtho/platform_ui",
@@ -1071,18 +1163,41 @@
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 52,
-      "forks": 4,
-      "updated_at": "2026-04-04T16:45:14Z",
+      "stars": 53,
+      "forks": 5,
+      "updated_at": "2026-12-17T21:35:37Z",
       "source": "github_user_location:KRTirtho",
       "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
         "usefulness": 2.85,
-        "maturity": 2.03
+        "maturity": 2.04
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.2015
+      "rank_score": 2.2055
+    },
+    {
+      "full_name": "NHTanvir/mcp-security-scan",
+      "name": "mcp-security-scan",
+      "html_url": "https://github.com/NHTanvir/mcp-security-scan",
+      "description": "mcp-security-scan is a Python CLI that finds prompt injection, broad permissions and hardcoded secrets in MCP server configs and tools.",
+      "category": "Developer Tools & Libraries",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 54,
+      "forks": 1,
+      "updated_at": "2026-12-31T13:49:49Z",
+      "source": "github_user_location:NHTanvir",
+      "owner_location": "Dhaka, Bangladesh",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 2.86,
+        "maturity": 2.01
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.199
     },
     {
       "full_name": "htr-tech/release-download",
@@ -1094,18 +1209,41 @@
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 46,
+      "stars": 45,
       "forks": 10,
-      "updated_at": "2026-04-20T08:44:58Z",
+      "updated_at": "2026-07-06T10:34:09Z",
       "source": "github_user_location:htr-tech",
       "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
-        "usefulness": 2.81,
+        "usefulness": 2.8,
         "maturity": 2.08
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.1995
+      "rank_score": 2.191
+    },
+    {
+      "full_name": "md-abu-kayser/bare-metal-nodejs-server",
+      "name": "bare-metal-nodejs-server",
+      "html_url": "https://github.com/md-abu-kayser/bare-metal-nodejs-server",
+      "description": "A dependency-free REST API built with Node.js native HTTP and TypeScript, featuring layered architecture, CRUD operations, JSON file persistence, and explicit request handling without Express.",
+      "category": "Developer Tools & Libraries",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 52,
+      "forks": 0,
+      "updated_at": "2026-12-29T13:57:18Z",
+      "source": "github_user_location:md-abu-kayser",
+      "owner_location": "Bangladesh",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 2.85,
+        "maturity": 2.0
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.1905
     },
     {
       "full_name": "htr-tech/Vigenere-Decoder",
@@ -1117,87 +1255,41 @@
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 39,
-      "forks": 11,
-      "updated_at": "2026-03-27T11:20:02Z",
+      "stars": 42,
+      "forks": 10,
+      "updated_at": "2026-09-15T17:50:01Z",
       "source": "github_user_location:htr-tech",
       "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
-        "usefulness": 2.76,
-        "maturity": 2.09
+        "usefulness": 2.78,
+        "maturity": 2.08
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.18
+      "rank_score": 2.184
     },
     {
-      "full_name": "MAHADI-143/MAHADI-GREEN",
-      "name": "MAHADI-GREEN",
-      "html_url": "https://github.com/MAHADI-143/MAHADI-GREEN",
-      "description": "This is Free file and random & Dumping cloning tool>",
+      "full_name": "NazmusSayad/Git-Stats",
+      "name": "Git-Stats",
+      "html_url": "https://github.com/NazmusSayad/Git-Stats",
+      "description": "Automates generation of GitHub activity stats and visual summaries.",
       "category": "Other FOSS Projects",
       "license": {
         "key": "gpl-3.0",
         "spdx_id": "GPL-3.0"
       },
-      "stars": 38,
-      "forks": 14,
-      "updated_at": "2025-08-22T05:37:36Z",
-      "source": "github_user_location:MAHADI-143",
-      "owner_location": "Chittagong,Bangladesh",
+      "stars": 46,
+      "forks": 2,
+      "updated_at": "2026-12-28T06:19:02Z",
+      "source": "github_user_location:NazmusSayad",
+      "owner_location": "Khulna, Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
-        "usefulness": 2.75,
-        "maturity": 2.12
+        "usefulness": 2.81,
+        "maturity": 2.02
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.1795
-    },
-    {
-      "full_name": "rupomsoft/Ecommerce-Rest-API-Free",
-      "name": "Ecommerce-Rest-API-Free",
-      "html_url": "https://github.com/rupomsoft/Ecommerce-Rest-API-Free",
-      "description": "Ecommerce-Rest-API-Free",
-      "category": "Developer Tools & Libraries",
-      "license": {
-        "key": "apache-2.0",
-        "spdx_id": "Apache-2.0"
-      },
-      "stars": 30,
-      "forks": 17,
-      "updated_at": "2026-03-02T01:58:25Z",
-      "source": "github_user_location:rupomsoft",
-      "owner_location": "Dhaka,Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 2.7,
-        "maturity": 2.14
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 2.168
-    },
-    {
-      "full_name": "sabbir-noyon/cpp-solutions",
-      "name": "cpp-solutions",
-      "html_url": "https://github.com/sabbir-noyon/cpp-solutions",
-      "description": "",
-      "category": "Other FOSS Projects",
-      "license": {
-        "key": "mit",
-        "spdx_id": "MIT"
-      },
-      "stars": 38,
-      "forks": 7,
-      "updated_at": "2026-04-21T18:25:04Z",
-      "source": "github_user_location:sabbir-noyon",
-      "owner_location": "Dhaka, Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 2.75,
-        "maturity": 2.06
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 2.1655
+      "rank_score": 2.1775
     },
     {
       "full_name": "JubayerRiyad/JubayerRiyad",
@@ -1209,41 +1301,133 @@
         "key": "gpl-3.0",
         "spdx_id": "GPL-3.0"
       },
-      "stars": 33,
-      "forks": 12,
-      "updated_at": "2026-03-09T21:07:15Z",
+      "stars": 34,
+      "forks": 11,
+      "updated_at": "2026-05-14T17:56:26Z",
       "source": "github_user_location:JubayerRiyad",
       "owner_location": "Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
-        "usefulness": 2.72,
-        "maturity": 2.1
+        "usefulness": 2.73,
+        "maturity": 2.09
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.163
+      "rank_score": 2.1585
     },
     {
-      "full_name": "rupomsoft/React-Business-Table",
-      "name": "React-Business-Table",
-      "html_url": "https://github.com/rupomsoft/React-Business-Table",
-      "description": "React-Business-Table",
+      "full_name": "mhhridoy7907/WhatsApp-inbox-viewer",
+      "name": "WhatsApp-inbox-viewer",
+      "html_url": "https://github.com/mhhridoy7907/WhatsApp-inbox-viewer",
+      "description": "A simple WhatsApp chat viewer that converts exported .txt chats into a beautiful WhatsApp-style interface using HTML, CSS and JavaScript.",
       "category": "Other FOSS Projects",
       "license": {
-        "key": "apache-2.0",
-        "spdx_id": "Apache-2.0"
+        "key": "mit",
+        "spdx_id": "MIT"
       },
-      "stars": 31,
-      "forks": 10,
-      "updated_at": "2026-04-22T07:51:12Z",
-      "source": "github_user_location:rupomsoft",
-      "owner_location": "Dhaka,Bangladesh",
+      "stars": 34,
+      "forks": 2,
+      "updated_at": "2026-12-08T20:48:59Z",
+      "source": "github_user_location:mhhridoy7907",
+      "owner_location": "Bangladesh, Sylhet City",
       "ai_scores": {
         "relevance": 2.0,
-        "usefulness": 2.71,
-        "maturity": 2.08
+        "usefulness": 2.73,
+        "maturity": 2.02
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.1525
+      "rank_score": 2.1395
+    },
+    {
+      "full_name": "KasRoudra/YT-Downloader",
+      "name": "YT-Downloader",
+      "html_url": "https://github.com/KasRoudra/YT-Downloader",
+      "description": "Download youtube videos or audios by ruby script",
+      "category": "Mobile Apps",
+      "license": {
+        "key": "gpl-3.0",
+        "spdx_id": "GPL-3.0"
+      },
+      "stars": 33,
+      "forks": 4,
+      "updated_at": "2026-11-15T01:15:19Z",
+      "source": "github_user_location:KasRoudra",
+      "owner_location": "Dhaka, Bangladesh",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 2.72,
+        "maturity": 2.03
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.139
+    },
+    {
+      "full_name": "md-abu-kayser/drive-mad",
+      "name": "drive-mad",
+      "html_url": "https://github.com/md-abu-kayser/drive-mad",
+      "description": "High-octane, dependency-free HTML5 arcade racing game (Canvas/WebGL) - keyboard, gamepad, and touch controls.",
+      "category": "Web Applications",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 30,
+      "forks": 6,
+      "updated_at": "2026-12-26T20:03:05Z",
+      "source": "github_user_location:md-abu-kayser",
+      "owner_location": "Bangladesh",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 2.7,
+        "maturity": 2.05
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.137
+    },
+    {
+      "full_name": "KasRoudra/MusPlayer",
+      "name": "MusPlayer",
+      "html_url": "https://github.com/KasRoudra/MusPlayer",
+      "description": "Terminal music player",
+      "category": "Other FOSS Projects",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 33,
+      "forks": 3,
+      "updated_at": "2026-11-30T09:58:19Z",
+      "source": "github_user_location:KasRoudra",
+      "owner_location": "Dhaka, Bangladesh",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 2.72,
+        "maturity": 2.02
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.136
+    },
+    {
+      "full_name": "KasRoudra/wififtp",
+      "name": "wififtp",
+      "html_url": "https://github.com/KasRoudra/wififtp",
+      "description": "Create a FTP Server and access files from device under same Wi-Fi/LAN/Router",
+      "category": "Other FOSS Projects",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 30,
+      "forks": 7,
+      "updated_at": "2026-06-26T16:57:19Z",
+      "source": "github_user_location:KasRoudra",
+      "owner_location": "Dhaka, Bangladesh",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 2.7,
+        "maturity": 2.06
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.136
     },
     {
       "full_name": "md-sazzadul-islam/laravel-dynamic-report-generator",
@@ -1266,68 +1450,22 @@
         "maturity": 2.06
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.1425
+      "rank_score": 2.1355
     },
     {
-      "full_name": "hasinhayder/cronos",
-      "name": "cronos",
-      "html_url": "https://github.com/hasinhayder/cronos",
-      "description": "A fullscreen multi location clock app with lots of customization -  Alpine.js and Tailwind",
+      "full_name": "hasinhayder/bookmark.py",
+      "name": "bookmark.py",
+      "html_url": "https://github.com/hasinhayder/bookmark.py",
+      "description": "A command-line tool to bookmark directories and quickly navigate between them.",
       "category": "Other FOSS Projects",
       "license": {
         "key": "mit",
         "spdx_id": "MIT"
       },
       "stars": 28,
-      "forks": 9,
-      "updated_at": "2026-03-08T15:24:27Z",
-      "source": "github_user_location:hasinhayder",
-      "owner_location": "Dhaka, Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 2.69,
-        "maturity": 2.08
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 2.1405
-    },
-    {
-      "full_name": "MAHADI-143/DUMP",
-      "name": "DUMP",
-      "html_url": "https://github.com/MAHADI-143/DUMP",
-      "description": "Facebook Ids Friends And Followers Extract Tool.This Tool Can Be Used To Dump Facebook Ids Friendlist And Followers And Separate Aslo Duplicate Removed,Faster Ids Collected Per Minutes 3 Lakh Ids Dump🚀🌪️",
-      "category": "Awesome Lists & Resource Collections",
-      "license": {
-        "key": "apache-2.0",
-        "spdx_id": "Apache-2.0"
-      },
-      "stars": 27,
-      "forks": 10,
-      "updated_at": "2026-01-12T18:48:49Z",
-      "source": "github_user_location:MAHADI-143",
-      "owner_location": "Chittagong,Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 2.68,
-        "maturity": 2.08
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 2.136
-    },
-    {
-      "full_name": "KasRoudra/wififtp",
-      "name": "wififtp",
-      "html_url": "https://github.com/KasRoudra/wififtp",
-      "description": "Create a FTP Server and access files from device under same Wi-Fi/LAN/Router",
-      "category": "Other FOSS Projects",
-      "license": {
-        "key": "mit",
-        "spdx_id": "MIT"
-      },
-      "stars": 29,
       "forks": 7,
-      "updated_at": "2026-01-12T23:22:35Z",
-      "source": "github_user_location:KasRoudra",
+      "updated_at": "2026-12-19T03:34:46Z",
+      "source": "github_user_location:hasinhayder",
       "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
@@ -1338,73 +1476,27 @@
       "rank_score": 2.1345
     },
     {
-      "full_name": "NazmusSayad/Git-Stats",
-      "name": "Git-Stats",
-      "html_url": "https://github.com/NazmusSayad/Git-Stats",
-      "description": "Automates generation of GitHub activity stats and visual summaries.",
-      "category": "Other FOSS Projects",
-      "license": {
-        "key": "gpl-3.0",
-        "spdx_id": "GPL-3.0"
-      },
-      "stars": 32,
-      "forks": 2,
-      "updated_at": "2026-04-23T08:24:29Z",
-      "source": "github_user_location:NazmusSayad",
-      "owner_location": "Khulna, Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 2.71,
-        "maturity": 2.02
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 2.1325
-    },
-    {
-      "full_name": "KasRoudra/MusPlayer",
-      "name": "MusPlayer",
-      "html_url": "https://github.com/KasRoudra/MusPlayer",
-      "description": "Terminal music player",
-      "category": "Other FOSS Projects",
+      "full_name": "KasRoudra/github-stats-card",
+      "name": "github-stats-card",
+      "html_url": "https://github.com/KasRoudra/github-stats-card",
+      "description": "Get github statistics in svg card/image which you can add in your github readme",
+      "category": "Developer Tools & Libraries",
       "license": {
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 32,
-      "forks": 3,
-      "updated_at": "2026-03-29T14:39:48Z",
+      "stars": 27,
+      "forks": 8,
+      "updated_at": "2026-11-11T02:03:09Z",
       "source": "github_user_location:KasRoudra",
       "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
-        "usefulness": 2.71,
-        "maturity": 2.02
+        "usefulness": 2.68,
+        "maturity": 2.07
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.1325
-    },
-    {
-      "full_name": "KasRoudra/YT-Downloader",
-      "name": "YT-Downloader",
-      "html_url": "https://github.com/KasRoudra/YT-Downloader",
-      "description": "Download youtube videos or audios by ruby script",
-      "category": "Mobile Apps",
-      "license": {
-        "key": "gpl-3.0",
-        "spdx_id": "GPL-3.0"
-      },
-      "stars": 31,
-      "forks": 4,
-      "updated_at": "2026-01-12T23:22:44Z",
-      "source": "github_user_location:KasRoudra",
-      "owner_location": "Dhaka, Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 2.71,
-        "maturity": 2.03
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 2.1325
+      "rank_score": 2.133
     },
     {
       "full_name": "KasRoudra/repository-readme-generator",
@@ -1418,7 +1510,7 @@
       },
       "stars": 28,
       "forks": 7,
-      "updated_at": "2026-01-12T23:22:37Z",
+      "updated_at": "2026-07-23T13:37:16Z",
       "source": "github_user_location:KasRoudra",
       "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
@@ -1427,69 +1519,46 @@
         "maturity": 2.06
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.1325
+      "rank_score": 2.1305
     },
     {
-      "full_name": "MAHADI-143/MULTI-FB",
-      "name": "MULTI-FB",
-      "html_url": "https://github.com/MAHADI-143/MULTI-FB",
-      "description": "This Is Free Friend & Followers Id Cloning Tool ⚠️☄️",
-      "category": "Other FOSS Projects",
-      "license": {
-        "key": "gpl-3.0",
-        "spdx_id": "GPL-3.0"
-      },
-      "stars": 29,
-      "forks": 6,
-      "updated_at": "2025-10-22T15:42:40Z",
-      "source": "github_user_location:MAHADI-143",
-      "owner_location": "Chittagong,Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 2.69,
-        "maturity": 2.05
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 2.1285
-    },
-    {
-      "full_name": "me-shaon/agent-skills",
-      "name": "agent-skills",
-      "html_url": "https://github.com/me-shaon/agent-skills",
-      "description": "",
-      "category": "Other FOSS Projects",
+      "full_name": "mhhridoy7907/esp32-radar-system",
+      "name": "esp32-radar-system",
+      "html_url": "https://github.com/mhhridoy7907/esp32-radar-system",
+      "description": "ESP32 based WiFi Radar System using Ultrasonic Sensor and Servo Motor.  This project creates a real-time radar-style web interface showing object distance and angle using ESP32 SoftAP.",
+      "category": "Web Applications",
       "license": {
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 27,
-      "forks": 5,
-      "updated_at": "2026-04-15T20:06:16Z",
-      "source": "github_user_location:me-shaon",
-      "owner_location": "Dhaka, Bangladesh",
+      "stars": 33,
+      "forks": 0,
+      "updated_at": "2026-12-05T09:34:16Z",
+      "source": "github_user_location:mhhridoy7907",
+      "owner_location": "Bangladesh, Sylhet City",
       "ai_scores": {
         "relevance": 2.0,
-        "usefulness": 2.68,
-        "maturity": 2.04
+        "usefulness": 2.72,
+        "maturity": 2.0
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.125
+      "rank_score": 2.129
     },
     {
-      "full_name": "KasRoudra/github-stats-card",
-      "name": "github-stats-card",
-      "html_url": "https://github.com/KasRoudra/github-stats-card",
-      "description": "Get github statistics in svg card/image which you can add in your github readme",
-      "category": "Developer Tools & Libraries",
+      "full_name": "mhhridoy7907/Online-Exam-System",
+      "name": "Online-Exam-System",
+      "html_url": "https://github.com/mhhridoy7907/Online-Exam-System",
+      "description": "A secure online MCQ exam system developed for MH2 IT Center.  Includes password-based exam start, animated countdown, 30-minute timer, answer auto-save, reload protection, and automatic result generation using localStorage.",
+      "category": "Other FOSS Projects",
       "license": {
         "key": "mit",
         "spdx_id": "MIT"
       },
       "stars": 25,
       "forks": 7,
-      "updated_at": "2026-03-18T10:05:40Z",
-      "source": "github_user_location:KasRoudra",
-      "owner_location": "Dhaka, Bangladesh",
+      "updated_at": "2026-11-05T11:59:11Z",
+      "source": "github_user_location:mhhridoy7907",
+      "owner_location": "Bangladesh, Sylhet City",
       "ai_scores": {
         "relevance": 2.0,
         "usefulness": 2.67,
@@ -1497,6 +1566,29 @@
       },
       "ai_notes": "heuristic fallback",
       "rank_score": 2.1245
+    },
+    {
+      "full_name": "nafiul-afk/github-treasures",
+      "name": "github-treasures",
+      "html_url": "https://github.com/nafiul-afk/github-treasures",
+      "description": "",
+      "category": "Awesome Lists & Resource Collections",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 29,
+      "forks": 3,
+      "updated_at": "2026-12-17T15:23:00Z",
+      "source": "github_user_location:nafiul-afk",
+      "owner_location": "Dhaka, Bangladesh",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 2.69,
+        "maturity": 2.02
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.1235
     },
     {
       "full_name": "KasRoudra/banner-generator",
@@ -1519,53 +1611,7 @@
         "maturity": 2.05
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.1215
-    },
-    {
-      "full_name": "nafiul-afk/github-treasures",
-      "name": "github-treasures",
-      "html_url": "https://github.com/nafiul-afk/github-treasures",
-      "description": "",
-      "category": "Other FOSS Projects",
-      "license": {
-        "key": "mit",
-        "spdx_id": "MIT"
-      },
-      "stars": 27,
-      "forks": 3,
-      "updated_at": "2026-03-10T00:26:10Z",
-      "source": "github_user_location:nafiul-afk",
-      "owner_location": "Dhaka, Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 2.68,
-        "maturity": 2.02
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 2.117
-    },
-    {
-      "full_name": "MAHADI-143/AUTO-COOKIE",
-      "name": "AUTO-COOKIE",
-      "html_url": "https://github.com/MAHADI-143/AUTO-COOKIE",
-      "description": "UNLIMITED COOKIE/TOKEN MAKE🤞",
-      "category": "Other FOSS Projects",
-      "license": {
-        "key": "apache-2.0",
-        "spdx_id": "Apache-2.0"
-      },
-      "stars": 22,
-      "forks": 7,
-      "updated_at": "2026-01-10T14:35:18Z",
-      "source": "github_user_location:MAHADI-143",
-      "owner_location": "Chittagong,Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 2.65,
-        "maturity": 2.06
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 2.1135
+      "rank_score": 2.1145
     },
     {
       "full_name": "htr-tech/crypt-ssl",
@@ -1577,41 +1623,110 @@
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 21,
+      "stars": 22,
       "forks": 8,
-      "updated_at": "2025-12-30T05:45:56Z",
+      "updated_at": "2026-06-04T15:51:03Z",
       "source": "github_user_location:htr-tech",
       "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
-        "usefulness": 2.64,
+        "usefulness": 2.65,
         "maturity": 2.07
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.112
+      "rank_score": 2.1135
     },
     {
-      "full_name": "rupomsoft/JavaScript-OOP-Tutorial-With-Example",
-      "name": "JavaScript-OOP-Tutorial-With-Example",
-      "html_url": "https://github.com/rupomsoft/JavaScript-OOP-Tutorial-With-Example",
-      "description": "",
-      "category": "Other FOSS Projects",
+      "full_name": "NHTanvir/awesome-claude-plugins",
+      "name": "awesome-claude-plugins",
+      "html_url": "https://github.com/NHTanvir/awesome-claude-plugins",
+      "description": "awesome-claude-plugins is a CI-checked list of Claude Code plugins and plugin marketplaces with install commands, manifest checks and a runs-code flag",
+      "category": "Awesome Lists & Resource Collections",
       "license": {
-        "key": "apache-2.0",
-        "spdx_id": "Apache-2.0"
+        "key": "cc0-1.0",
+        "spdx_id": "CC0-1.0"
       },
-      "stars": 16,
-      "forks": 16,
-      "updated_at": "2024-12-25T11:55:03Z",
-      "source": "github_user_location:rupomsoft",
-      "owner_location": "Dhaka,Bangladesh",
+      "stars": 10,
+      "forks": 19,
+      "updated_at": "2026-12-30T07:31:39Z",
+      "source": "github_user_location:NHTanvir",
+      "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
-        "usefulness": 2.61,
-        "maturity": 2.13
+        "usefulness": 2.57,
+        "maturity": 2.16
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.1095
+      "rank_score": 2.1135
+    },
+    {
+      "full_name": "zonayedpca/statikapi",
+      "name": "statikapi",
+      "html_url": "https://github.com/zonayedpca/statikapi",
+      "description": "StatikAPI turns filesystem route modules into static JSON endpoints. Scaffold new projects with create-statikapi, run local dev with a preview UI, and deploy with Cloudflare, Netlify, or GitHub Pages. https://statikapi.com · https://statikapi.com/docs",
+      "category": "Developer Tools & Libraries",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 26,
+      "forks": 2,
+      "updated_at": "2026-10-01T10:22:35Z",
+      "source": "github_user_location:zonayedpca",
+      "owner_location": "Dhaka, Bangladesh",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 2.67,
+        "maturity": 2.02
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.1105
+    },
+    {
+      "full_name": "mhhridoy7907/MH2-AI-PC-Assistant",
+      "name": "MH2-AI-PC-Assistant",
+      "html_url": "https://github.com/mhhridoy7907/MH2-AI-PC-Assistant",
+      "description": "Control your Windows PC from your phone using voice or text commands. Open apps, search the web, and automate PC tasks with Python, Firebase, and web technologies.",
+      "category": "Web Applications",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 21,
+      "forks": 6,
+      "updated_at": "2026-12-17T01:50:08Z",
+      "source": "github_user_location:mhhridoy7907",
+      "owner_location": "Bangladesh, Sylhet City",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 2.64,
+        "maturity": 2.05
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.109
+    },
+    {
+      "full_name": "mhhridoy7907/Coffee-Website",
+      "name": "Coffee-Website",
+      "html_url": "https://github.com/mhhridoy7907/Coffee-Website",
+      "description": "A modern and responsive coffee shop website built using HTML, CSS, and JavaScript with animations and sliders.",
+      "category": "Web Applications",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 25,
+      "forks": 0,
+      "updated_at": "2026-12-02T14:49:58Z",
+      "source": "github_user_location:mhhridoy7907",
+      "owner_location": "Bangladesh, Sylhet City",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 2.67,
+        "maturity": 2.0
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.1045
     },
     {
       "full_name": "htr-tech/GithubStat",
@@ -1634,7 +1749,7 @@
         "maturity": 2.08
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.108
+      "rank_score": 2.101
     },
     {
       "full_name": "md-sazzadul-islam/flutter-secret-diary-notes-with-lock",
@@ -1646,9 +1761,9 @@
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 19,
+      "stars": 20,
       "forks": 5,
-      "updated_at": "2026-01-17T06:00:42Z",
+      "updated_at": "2026-08-26T15:32:13Z",
       "source": "github_user_location:md-sazzadul-islam",
       "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
@@ -1657,53 +1772,7 @@
         "maturity": 2.04
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.0975
-    },
-    {
-      "full_name": "KasRoudra/httpserver",
-      "name": "httpserver",
-      "html_url": "https://github.com/KasRoudra/httpserver",
-      "description": "Create a http server in your pc to access files from any other devices under same Wi-Fi!",
-      "category": "Mobile Apps",
-      "license": {
-        "key": "gpl-3.0",
-        "spdx_id": "GPL-3.0"
-      },
-      "stars": 19,
-      "forks": 4,
-      "updated_at": "2026-01-12T23:22:19Z",
-      "source": "github_user_location:KasRoudra",
-      "owner_location": "Dhaka, Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 2.63,
-        "maturity": 2.03
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 2.0945
-    },
-    {
-      "full_name": "rupomsoft/SSLCOMMERZ-Payment-Gateway-With-NEXT.JS-App-Router",
-      "name": "SSLCOMMERZ-Payment-Gateway-With-NEXT.JS-App-Router",
-      "html_url": "https://github.com/rupomsoft/SSLCOMMERZ-Payment-Gateway-With-NEXT.JS-App-Router",
-      "description": "SSLCOMMERZ Payment Gateway With NEXT.JS App Router",
-      "category": "Fintech & Payments",
-      "license": {
-        "key": "apache-2.0",
-        "spdx_id": "Apache-2.0"
-      },
-      "stars": 13,
-      "forks": 11,
-      "updated_at": "2025-10-27T16:31:04Z",
-      "source": "github_user_location:rupomsoft",
-      "owner_location": "Dhaka,Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 2.59,
-        "maturity": 2.09
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 2.0935
+      "rank_score": 2.0985
     },
     {
       "full_name": "htr-tech/0xTwin",
@@ -1715,18 +1784,41 @@
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 21,
+      "stars": 23,
       "forks": 1,
-      "updated_at": "2025-12-24T01:21:37Z",
+      "updated_at": "2026-07-04T19:55:09Z",
       "source": "github_user_location:htr-tech",
       "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
-        "usefulness": 2.64,
+        "usefulness": 2.65,
         "maturity": 2.01
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.091
+      "rank_score": 2.0955
+    },
+    {
+      "full_name": "md-abu-kayser/docker-ultimate-notebook",
+      "name": "docker-ultimate-notebook",
+      "html_url": "https://github.com/md-abu-kayser/docker-ultimate-notebook",
+      "description": "A practical Docker notebook covering fundamentals, images, Compose, networking, storage, security, CI/CD, Swarm, monitoring, and production best practices.",
+      "category": "Other FOSS Projects",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 19,
+      "forks": 2,
+      "updated_at": "2026-12-30T13:14:53Z",
+      "source": "github_user_location:md-abu-kayser",
+      "owner_location": "Bangladesh",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 2.63,
+        "maturity": 2.02
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.0925
     },
     {
       "full_name": "JubayerRiyad/html_pack",
@@ -1749,7 +1841,7 @@
         "maturity": 2.02
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.0885
+      "rank_score": 2.0825
     },
     {
       "full_name": "md-sazzadul-islam/passport-management-system",
@@ -1772,7 +1864,99 @@
         "maturity": 2.01
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.0865
+      "rank_score": 2.0795
+    },
+    {
+      "full_name": "md-sazzadul-islam/front-desk-visitor-management",
+      "name": "front-desk-visitor-management",
+      "html_url": "https://github.com/md-sazzadul-islam/front-desk-visitor-management",
+      "description": "A front desk / visitor management system is an important aspect of a business. The front desk / visitor is the first     point of contact for customers and it can make or break their experience.",
+      "category": "Other FOSS Projects",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 18,
+      "forks": 0,
+      "updated_at": "2026-09-24T08:15:15Z",
+      "source": "github_user_location:md-sazzadul-islam",
+      "owner_location": "Dhaka, Bangladesh",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 2.62,
+        "maturity": 2.0
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.079
+    },
+    {
+      "full_name": "sulaimanbiswas/fully-responsive-sidebar",
+      "name": "fully-responsive-sidebar",
+      "html_url": "https://github.com/sulaimanbiswas/fully-responsive-sidebar",
+      "description": "A fully responsive sidebar built with Next.js, TypeScript, Tailwind CSS, ShadCN, and Lucide Icons. This sidebar is easily customizable, adapts to different screen sizes, and includes smooth animations and a toggle button for enhanced usability on smaller devices.",
+      "category": "Other FOSS Projects",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 17,
+      "forks": 0,
+      "updated_at": "2026-11-01T10:25:18Z",
+      "source": "github_user_location:sulaimanbiswas",
+      "owner_location": "Dhaka, Bangladesh",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 2.61,
+        "maturity": 2.0
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.0765
+    },
+    {
+      "full_name": "mhhridoy7907/3D-Planet-Website",
+      "name": "3D-Planet-Website",
+      "html_url": "https://github.com/mhhridoy7907/3D-Planet-Website",
+      "description": "3D Planet Web  Interactive solar system with 3D spinning planets, glowing header, starry background, and smooth scroll animations built with Three.js, HTML, and CSS.",
+      "category": "Web Applications",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 17,
+      "forks": 0,
+      "updated_at": "2026-11-07T05:00:02Z",
+      "source": "github_user_location:mhhridoy7907",
+      "owner_location": "Bangladesh, Sylhet City",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 2.61,
+        "maturity": 2.0
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.0765
+    },
+    {
+      "full_name": "mhhridoy7907/mh2-ai-chatbot",
+      "name": "mh2-ai-chatbot",
+      "html_url": "https://github.com/mhhridoy7907/mh2-ai-chatbot",
+      "description": "Lightweight front-end AI chatbot interface with dynamic message rendering, simulated bot intelligence, and interactive UI effects. Built using vanilla JavaScript with no external dependencies.",
+      "category": "Other FOSS Projects",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 16,
+      "forks": 0,
+      "updated_at": "2026-10-23T13:36:06Z",
+      "source": "github_user_location:mhhridoy7907",
+      "owner_location": "Bangladesh, Sylhet City",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 2.61,
+        "maturity": 2.0
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.0745
     },
     {
       "full_name": "KasRoudra/kasroudra.github.io",
@@ -1795,76 +1979,53 @@
         "maturity": 2.0
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.08
+      "rank_score": 2.074
     },
     {
-      "full_name": "rupomsoft/express-fileforge",
-      "name": "express-fileforge",
-      "html_url": "https://github.com/rupomsoft/express-fileforge",
-      "description": "express-fileforge is a file upload utility for Express.js that simplifies file handling. It provides a convenient way to save files to the server and manage file storage paths. This package is designed to be easy to use and integrate seamlessly with your Express.js applications.",
-      "category": "Government & Utility Services",
-      "license": {
-        "key": "mit",
-        "spdx_id": "MIT"
-      },
-      "stars": 18,
-      "forks": 3,
-      "updated_at": "2025-02-22T10:40:04Z",
-      "source": "github_user_location:rupomsoft",
-      "owner_location": "Dhaka,Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 2.62,
-        "maturity": 2.02
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 2.078
-    },
-    {
-      "full_name": "md-sazzadul-islam/front-desk-visitor-management",
-      "name": "front-desk-visitor-management",
-      "html_url": "https://github.com/md-sazzadul-islam/front-desk-visitor-management",
-      "description": "A front desk / visitor management system is an important aspect of a business. The front desk / visitor is the first     point of contact for customers and it can make or break their experience.",
+      "full_name": "nafiul-afk/skills-integrate-mcp-with-copilot",
+      "name": "skills-integrate-mcp-with-copilot",
+      "html_url": "https://github.com/nafiul-afk/skills-integrate-mcp-with-copilot",
+      "description": "Exercise: Integrate Model Context Protocol with GitHub Copilot",
       "category": "Other FOSS Projects",
       "license": {
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 18,
-      "forks": 0,
-      "updated_at": "2025-12-15T18:27:30Z",
-      "source": "github_user_location:md-sazzadul-islam",
+      "stars": 13,
+      "forks": 3,
+      "updated_at": "2026-10-10T07:08:25Z",
+      "source": "github_user_location:nafiul-afk",
       "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
-        "usefulness": 2.62,
-        "maturity": 2.0
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 2.078
-    },
-    {
-      "full_name": "rupomsoft/Product-Cart-Rest-API-Free",
-      "name": "Product-Cart-Rest-API-Free",
-      "html_url": "https://github.com/rupomsoft/Product-Cart-Rest-API-Free",
-      "description": "Product-Cart-Rest-API-Free",
-      "category": "Developer Tools & Libraries",
-      "license": {
-        "key": "apache-2.0",
-        "spdx_id": "Apache-2.0"
-      },
-      "stars": 16,
-      "forks": 2,
-      "updated_at": "2025-10-06T09:31:06Z",
-      "source": "github_user_location:rupomsoft",
-      "owner_location": "Dhaka,Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 2.61,
+        "usefulness": 2.59,
         "maturity": 2.02
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.0775
+      "rank_score": 2.0725
+    },
+    {
+      "full_name": "sulaimanbiswas/sulaimanbiswas",
+      "name": "sulaimanbiswas",
+      "html_url": "https://github.com/sulaimanbiswas/sulaimanbiswas",
+      "description": "",
+      "category": "Other FOSS Projects",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 15,
+      "forks": 1,
+      "updated_at": "2026-06-30T10:18:50Z",
+      "source": "github_user_location:sulaimanbiswas",
+      "owner_location": "Dhaka, Bangladesh",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 2.6,
+        "maturity": 2.01
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.071
     },
     {
       "full_name": "KRTirtho/jiosaavn",
@@ -1876,79 +2037,56 @@
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 15,
+      "stars": 14,
       "forks": 1,
-      "updated_at": "2026-02-19T18:44:44Z",
+      "updated_at": "2026-11-11T14:05:43Z",
       "source": "github_user_location:KRTirtho",
       "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
-        "usefulness": 2.6,
+        "usefulness": 2.59,
         "maturity": 2.01
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.074
+      "rank_score": 2.0705
     },
     {
-      "full_name": "zonayedpca/statikapi",
-      "name": "statikapi",
-      "html_url": "https://github.com/zonayedpca/statikapi",
-      "description": "StatikAPI — build APIs as static JSON. Dynamic routes via paths(), manifest, pretty/minified output, and deploy presets (Cloudflare, Netlify, GitHub Pages). https://statikapi.com  · https://statikapi.com/docs",
+      "full_name": "shajibsikder/buysellgo-cms",
+      "name": "buysellgo-cms",
+      "html_url": "https://github.com/shajibsikder/buysellgo-cms",
+      "description": "A Laravel-based classified-commerce marketplace system inspired by Bikroy.com where users can buy and sell products. It supports user authentication, product listings, category browsing, and direct buyer-seller communication via WhatsApp or messaging, built with PHP and MySQL.",
+      "category": "Awesome Lists & Resource Collections",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 13,
+      "forks": 1,
+      "updated_at": "2026-12-25T03:12:47Z",
+      "source": "github_user_location:shajibsikder",
+      "owner_location": "Bangladesh",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 2.59,
+        "maturity": 2.01
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.0705
+    },
+    {
+      "full_name": "NHTanvir/agent-ci-regression",
+      "name": "agent-ci-regression",
+      "html_url": "https://github.com/NHTanvir/agent-ci-regression",
+      "description": "agent-ci-regression is a Python pytest plugin that turns recorded AI agent runs into offline CI regression tests.",
       "category": "Developer Tools & Libraries",
       "license": {
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 14,
-      "forks": 1,
-      "updated_at": "2025-12-10T07:27:07Z",
-      "source": "github_user_location:zonayedpca",
-      "owner_location": "Dhaka, Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 2.59,
-        "maturity": 2.01
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 2.0685
-    },
-    {
-      "full_name": "MAHADI-143/FB-BOT",
-      "name": "FB-BOT",
-      "html_url": "https://github.com/MAHADI-143/FB-BOT",
-      "description": "FACEBOOK AUTO COMMENT & SHARE BOT",
-      "category": "Other FOSS Projects",
-      "license": {
-        "key": "gpl-3.0",
-        "spdx_id": "GPL-3.0"
-      },
-      "stars": 14,
-      "forks": 2,
-      "updated_at": "2025-07-27T17:49:22Z",
-      "source": "github_user_location:MAHADI-143",
-      "owner_location": "Chittagong,Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 2.59,
-        "maturity": 2.02
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 2.0675
-    },
-    {
-      "full_name": "KasRoudra/setfont",
-      "name": "setfont",
-      "html_url": "https://github.com/KasRoudra/setfont",
-      "description": "Use customized font in termux according to your wish!",
-      "category": "Other FOSS Projects",
-      "license": {
-        "key": "gpl-3.0",
-        "spdx_id": "GPL-3.0"
-      },
       "stars": 13,
       "forks": 1,
-      "updated_at": "2026-01-12T23:22:46Z",
-      "source": "github_user_location:KasRoudra",
+      "updated_at": "2026-12-29T08:09:39Z",
+      "source": "github_user_location:NHTanvir",
       "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
@@ -1956,30 +2094,191 @@
         "maturity": 2.01
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.0675
+      "rank_score": 2.0705
     },
     {
-      "full_name": "KRTirtho/piped_client",
-      "name": "piped_client",
-      "html_url": "https://github.com/KRTirtho/piped_client",
-      "description": "[WIP] API Client for https://piped.video",
+      "full_name": "nafiul-afk/skills-github-pages",
+      "name": "skills-github-pages",
+      "html_url": "https://github.com/nafiul-afk/skills-github-pages",
+      "description": "Exercise: Create a site or blog from your GitHub repositories with GitHub Pages",
+      "category": "Web Applications",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 15,
+      "forks": 0,
+      "updated_at": "2026-10-10T07:08:22Z",
+      "source": "github_user_location:nafiul-afk",
+      "owner_location": "Dhaka, Bangladesh",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 2.6,
+        "maturity": 2.0
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.07
+    },
+    {
+      "full_name": "nafiul-afk/nafiul-afk.github.io",
+      "name": "nafiul-afk.github.io",
+      "html_url": "https://github.com/nafiul-afk/nafiul-afk.github.io",
+      "description": "Personal Blog",
+      "category": "Other FOSS Projects",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 14,
+      "forks": 0,
+      "updated_at": "2026-10-30T14:39:08Z",
+      "source": "github_user_location:nafiul-afk",
+      "owner_location": "Dhaka, Bangladesh",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 2.59,
+        "maturity": 2.0
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.0665
+    },
+    {
+      "full_name": "hasancse91/weather-app-android-mvvm-dagger",
+      "name": "weather-app-android-mvvm-dagger",
+      "html_url": "https://github.com/hasancse91/weather-app-android-mvvm-dagger",
+      "description": "",
       "category": "Mobile Apps",
       "license": {
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 10,
-      "forks": 5,
-      "updated_at": "2025-11-29T14:45:32Z",
-      "source": "github_user_location:KRTirtho",
+      "stars": 11,
+      "forks": 3,
+      "updated_at": "2026-12-11T05:52:52Z",
+      "source": "github_user_location:hasancse91",
       "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
         "usefulness": 2.57,
-        "maturity": 2.04
+        "maturity": 2.02
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.0675
+      "rank_score": 2.0665
+    },
+    {
+      "full_name": "mhhridoy7907/GED-1207-Academic-Attendance-System",
+      "name": "GED-1207-Academic-Attendance-System",
+      "html_url": "https://github.com/mhhridoy7907/GED-1207-Academic-Attendance-System",
+      "description": "A web-based attendance management system developed to assist the GED 1207 course teacher with faster, organized, and real-time student attendance management.",
+      "category": "Web Applications",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 13,
+      "forks": 0,
+      "updated_at": "2026-11-06T14:35:11Z",
+      "source": "github_user_location:mhhridoy7907",
+      "owner_location": "Bangladesh, Sylhet City",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 2.59,
+        "maturity": 2.0
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.0655
+    },
+    {
+      "full_name": "nafiul-afk/skills-introduction-to-github",
+      "name": "skills-introduction-to-github",
+      "html_url": "https://github.com/nafiul-afk/skills-introduction-to-github",
+      "description": "Exercise: Introduction to GitHub",
+      "category": "Other FOSS Projects",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 13,
+      "forks": 0,
+      "updated_at": "2026-10-10T07:08:20Z",
+      "source": "github_user_location:nafiul-afk",
+      "owner_location": "Dhaka, Bangladesh",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 2.59,
+        "maturity": 2.0
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.0645
+    },
+    {
+      "full_name": "NazmusSayad/offsite",
+      "name": "offsite",
+      "html_url": "https://github.com/NazmusSayad/offsite",
+      "description": "Claude Code, Codex and OpenCode in your browser. Shares sessions with their CLIs, so you can start in one and resume in the other. Includes a terminal, file previews and git diffs.",
+      "category": "Developer Tools & Libraries",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 12,
+      "forks": 0,
+      "updated_at": "2026-12-28T06:19:08Z",
+      "source": "github_user_location:NazmusSayad",
+      "owner_location": "Khulna, Bangladesh",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 2.58,
+        "maturity": 2.0
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.063
+    },
+    {
+      "full_name": "JubayerRiyad/jub_badge",
+      "name": "jub_badge",
+      "html_url": "https://github.com/JubayerRiyad/jub_badge",
+      "description": "I'm Jubayer Riyad Web Design and Developer. I am very passionate and dedicated to my work. I have acquired the skill and knowledge necessary to make your project successful. If you choose me I will give my best to make you happy with my work.",
+      "category": "Developer Tools & Libraries",
+      "license": {
+        "key": "gpl-3.0",
+        "spdx_id": "GPL-3.0"
+      },
+      "stars": 12,
+      "forks": 0,
+      "updated_at": "2026-12-04T09:01:19Z",
+      "source": "github_user_location:JubayerRiyad",
+      "owner_location": "Bangladesh",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 2.58,
+        "maturity": 2.0
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.062
+    },
+    {
+      "full_name": "mhhridoy7907/mhhridoy7907",
+      "name": "mhhridoy7907",
+      "html_url": "https://github.com/mhhridoy7907/mhhridoy7907",
+      "description": "",
+      "category": "Other FOSS Projects",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 12,
+      "forks": 0,
+      "updated_at": "2026-10-28T16:01:49Z",
+      "source": "github_user_location:mhhridoy7907",
+      "owner_location": "Bangladesh, Sylhet City",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 2.58,
+        "maturity": 2.0
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.061
     },
     {
       "full_name": "KasRoudra/muxlock",
@@ -2002,22 +2301,22 @@
         "maturity": 2.02
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.067
+      "rank_score": 2.06
     },
     {
-      "full_name": "nafiul-afk/nafiul-afk.github.io",
-      "name": "nafiul-afk.github.io",
-      "html_url": "https://github.com/nafiul-afk/nafiul-afk.github.io",
-      "description": "Personal Blog",
+      "full_name": "KasRoudra/setfont",
+      "name": "setfont",
+      "html_url": "https://github.com/KasRoudra/setfont",
+      "description": "Use customized font in termux according to your wish!",
       "category": "Other FOSS Projects",
       "license": {
-        "key": "mit",
-        "spdx_id": "MIT"
+        "key": "gpl-3.0",
+        "spdx_id": "GPL-3.0"
       },
       "stars": 13,
       "forks": 0,
-      "updated_at": "2026-04-08T12:52:17Z",
-      "source": "github_user_location:nafiul-afk",
+      "updated_at": "2026-01-12T23:22:46Z",
+      "source": "github_user_location:KasRoudra",
       "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
@@ -2025,145 +2324,122 @@
         "maturity": 2.0
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.0665
+      "rank_score": 2.0575
     },
     {
-      "full_name": "nafiul-afk/skills-github-pages",
-      "name": "skills-github-pages",
-      "html_url": "https://github.com/nafiul-afk/skills-github-pages",
-      "description": "Exercise: Create a site or blog from your GitHub repositories with GitHub Pages",
+      "full_name": "mhhridoy7907/mh2-it-center-website",
+      "name": "mh2-it-center-website",
+      "html_url": "https://github.com/mhhridoy7907/mh2-it-center-website",
+      "description": "Professional IT Training Center Website | Responsive, Modern, Fixed Hero Background, Full Online Classes, Services & Team Showcase",
       "category": "Web Applications",
       "license": {
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 14,
+      "stars": 11,
       "forks": 0,
-      "updated_at": "2026-01-21T10:05:38Z",
-      "source": "github_user_location:nafiul-afk",
-      "owner_location": "Dhaka, Bangladesh",
+      "updated_at": "2026-10-23T13:36:00Z",
+      "source": "github_user_location:mhhridoy7907",
+      "owner_location": "Bangladesh, Sylhet City",
       "ai_scores": {
         "relevance": 2.0,
-        "usefulness": 2.59,
+        "usefulness": 2.57,
         "maturity": 2.0
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.0655
+      "rank_score": 2.0575
     },
     {
-      "full_name": "nafiul-afk/skills-integrate-mcp-with-copilot",
-      "name": "skills-integrate-mcp-with-copilot",
-      "html_url": "https://github.com/nafiul-afk/skills-integrate-mcp-with-copilot",
-      "description": "Exercise: Integrate Model Context Protocol with GitHub Copilot",
-      "category": "Other FOSS Projects",
-      "license": {
-        "key": "mit",
-        "spdx_id": "MIT"
-      },
-      "stars": 12,
-      "forks": 3,
-      "updated_at": "2025-10-03T22:35:50Z",
-      "source": "github_user_location:nafiul-afk",
-      "owner_location": "Dhaka, Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 2.58,
-        "maturity": 2.02
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 2.065
-    },
-    {
-      "full_name": "hasinhayder/cryptography-examples",
-      "name": "cryptography-examples",
-      "html_url": "https://github.com/hasinhayder/cryptography-examples",
-      "description": "A versatile encryption and hashing playground built with Alpine.js and CryptoJS, supporting multiple ciphers, encoding methods, and hash functions. Explore, learn, and experiment with secure cryptographic techniques!",
-      "category": "Other FOSS Projects",
+      "full_name": "mhhridoy7907/Chess-Game",
+      "name": "Chess-Game",
+      "html_url": "https://github.com/mhhridoy7907/Chess-Game",
+      "description": "A web-based interactive chess game with custom-styled pieces and animations",
+      "category": "Web Applications",
       "license": {
         "key": "mit",
         "spdx_id": "MIT"
       },
       "stars": 11,
-      "forks": 2,
-      "updated_at": "2026-03-08T15:24:37Z",
-      "source": "github_user_location:hasinhayder",
-      "owner_location": "Dhaka, Bangladesh",
+      "forks": 0,
+      "updated_at": "2026-10-23T13:36:03Z",
+      "source": "github_user_location:mhhridoy7907",
+      "owner_location": "Bangladesh, Sylhet City",
       "ai_scores": {
         "relevance": 2.0,
         "usefulness": 2.57,
-        "maturity": 2.02
+        "maturity": 2.0
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.0645
+      "rank_score": 2.0575
     },
     {
-      "full_name": "MAHADI-143/ENC_PY3",
-      "name": "ENC_PY3",
-      "html_url": "https://github.com/MAHADI-143/ENC_PY3",
-      "description": "Encript Marshal Python3 Only",
-      "category": "Other FOSS Projects",
-      "license": {
-        "key": "apache-2.0",
-        "spdx_id": "Apache-2.0"
-      },
-      "stars": 10,
-      "forks": 6,
-      "updated_at": "2024-11-04T19:56:32Z",
-      "source": "github_user_location:MAHADI-143",
-      "owner_location": "Chittagong,Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 2.57,
-        "maturity": 2.05
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 2.0605
-    },
-    {
-      "full_name": "nafiul-afk/skills-introduction-to-github",
-      "name": "skills-introduction-to-github",
-      "html_url": "https://github.com/nafiul-afk/skills-introduction-to-github",
-      "description": "Exercise: Introduction to GitHub",
+      "full_name": "mhhridoy7907/mh2-solar-system",
+      "name": "mh2-solar-system",
+      "html_url": "https://github.com/mhhridoy7907/mh2-solar-system",
+      "description": "Galaxy Engine is a real-time 3D space simulation built with Three.js featuring dynamic planets, orbital mechanics, cinematic lighting, starfield rendering, and immersive free-flight camera controls.",
       "category": "Other FOSS Projects",
       "license": {
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 12,
-      "forks": 0,
-      "updated_at": "2025-10-03T22:35:02Z",
-      "source": "github_user_location:nafiul-afk",
-      "owner_location": "Dhaka, Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 2.58,
-        "maturity": 2.0
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 2.057
-    },
-    {
-      "full_name": "MAHADI-143/T-Banner",
-      "name": "T-Banner",
-      "html_url": "https://github.com/MAHADI-143/T-Banner",
-      "description": "THIS IS TERMUX BANNER TOOLS",
-      "category": "Other FOSS Projects",
-      "license": {
-        "key": "apache-2.0",
-        "spdx_id": "Apache-2.0"
-      },
       "stars": 10,
-      "forks": 2,
-      "updated_at": "2025-08-01T09:09:52Z",
-      "source": "github_user_location:MAHADI-143",
-      "owner_location": "Chittagong,Bangladesh",
+      "forks": 0,
+      "updated_at": "2026-10-23T13:35:58Z",
+      "source": "github_user_location:mhhridoy7907",
+      "owner_location": "Bangladesh, Sylhet City",
       "ai_scores": {
         "relevance": 2.0,
         "usefulness": 2.57,
-        "maturity": 2.02
+        "maturity": 2.0
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.0565
+      "rank_score": 2.0555
+    },
+    {
+      "full_name": "JubayerRiyad/Github-Achievements",
+      "name": "Github-Achievements",
+      "html_url": "https://github.com/JubayerRiyad/Github-Achievements",
+      "description": "I'm Jubayer Riyad Web Design and Developer. I am very passionate and dedicated to my work. I have acquired the skill and knowledge necessary to make your project successful. If you choose me I will give my best to make you happy with my work.",
+      "category": "Web Applications",
+      "license": {
+        "key": "gpl-3.0",
+        "spdx_id": "GPL-3.0"
+      },
+      "stars": 10,
+      "forks": 0,
+      "updated_at": "2026-10-26T08:44:25Z",
+      "source": "github_user_location:JubayerRiyad",
+      "owner_location": "Bangladesh",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 2.57,
+        "maturity": 2.0
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.0555
+    },
+    {
+      "full_name": "KRTirtho/wikipedia_api",
+      "name": "wikipedia_api",
+      "html_url": "https://github.com/KRTirtho/wikipedia_api",
+      "description": "Wikipedia API generated using OpenApi Specification for Dart and Flutter",
+      "category": "Mobile Apps",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 11,
+      "forks": 0,
+      "updated_at": "2026-05-07T18:18:03Z",
+      "source": "github_user_location:KRTirtho",
+      "owner_location": "Dhaka, Bangladesh",
+      "ai_scores": {
+        "relevance": 2.0,
+        "usefulness": 2.57,
+        "maturity": 2.0
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 2.0525
     },
     {
       "full_name": "KasRoudra/stats-card",
@@ -2186,101 +2462,78 @@
         "maturity": 2.0
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 2.0565
-    },
-    {
-      "full_name": "MAHADI-143/MAHADI-PROTECT",
-      "name": "MAHADI-PROTECT",
-      "html_url": "https://github.com/MAHADI-143/MAHADI-PROTECT",
-      "description": "PROTECT DATA FROM TERMUX VIRUS  🦠",
-      "category": "Other FOSS Projects",
-      "license": {
-        "key": "apache-2.0",
-        "spdx_id": "Apache-2.0"
-      },
-      "stars": 11,
-      "forks": 0,
-      "updated_at": "2025-11-18T14:21:56Z",
-      "source": "github_user_location:MAHADI-143",
-      "owner_location": "Chittagong,Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 2.57,
-        "maturity": 2.0
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 2.0545
-    },
-    {
-      "full_name": "hasancse91/weather-app-android-mvvm-dagger",
-      "name": "weather-app-android-mvvm-dagger",
-      "html_url": "https://github.com/hasancse91/weather-app-android-mvvm-dagger",
-      "description": "",
-      "category": "Mobile Apps",
-      "license": {
-        "key": "mit",
-        "spdx_id": "MIT"
-      },
-      "stars": 11,
-      "forks": 3,
-      "updated_at": "2024-04-26T15:56:36Z",
-      "source": "github_user_location:hasancse91",
-      "owner_location": "Dhaka, Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 2.57,
-        "maturity": 2.02
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 2.0465
-    },
-    {
-      "full_name": "JubayerRiyad/jub_badge",
-      "name": "jub_badge",
-      "html_url": "https://github.com/JubayerRiyad/jub_badge",
-      "description": "I'm Jubayer Riyad Web Design and Developer. I am very passionate and dedicated to my work. I have acquired the skill and knowledge necessary to make your project successful. If you choose me I will give my best to make you happy with my work.",
-      "category": "Developer Tools & Libraries",
-      "license": {
-        "key": "gpl-3.0",
-        "spdx_id": "GPL-3.0"
-      },
-      "stars": 11,
-      "forks": 0,
-      "updated_at": "2025-01-11T01:51:32Z",
-      "source": "github_user_location:JubayerRiyad",
-      "owner_location": "Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 2.57,
-        "maturity": 2.0
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 2.0465
+      "rank_score": 2.0495
     }
   ],
   "selected": [
     {
-      "full_name": "FunctionError/PiratesTv",
-      "name": "PiratesTv",
-      "html_url": "https://github.com/FunctionError/PiratesTv",
-      "description": "📢 This project is not maintained anymore 📢",
-      "category": "Awesome Lists & Resource Collections",
+      "full_name": "ferdousmikdad/Mikuda",
+      "name": "Mikuda",
+      "html_url": "https://github.com/ferdousmikdad/Mikuda",
+      "description": "Free, open-source OpenAI Skydive alternative for Windows: a desktop voice assistant that clicks and types for you. Works with Claude, Codex (ChatGPT plan), Gemini or a local model. Written in Rust.",
+      "category": "Developer Tools & Libraries",
       "license": {
-        "key": "agpl-3.0",
-        "spdx_id": "AGPL-3.0"
+        "key": "mit",
+        "spdx_id": "MIT"
       },
-      "stars": 116,
-      "forks": 42,
-      "updated_at": "2026-04-23T10:14:15Z",
-      "source": "github_repo_search:bangladesh in:name,description,readme",
-      "owner_location": "192.186.88.1",
+      "stars": 74,
+      "forks": 20,
+      "updated_at": "2026-12-31T00:57:13Z",
+      "source": "github_repo_search:topic:bangla",
+      "owner_location": "Dahaka, Bangladesh",
       "ai_scores": {
         "relevance": 4.5,
-        "usefulness": 3.27,
-        "maturity": 2.35
+        "usefulness": 2.99,
+        "maturity": 2.17
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 3.6395
+      "rank_score": 3.4425
+    },
+    {
+      "full_name": "sakhadib/Awesome-Bangla-NLP-Papers",
+      "name": "Awesome-Bangla-NLP-Papers",
+      "html_url": "https://github.com/sakhadib/Awesome-Bangla-NLP-Papers",
+      "description": "The Central Hub for Bangla NLP Resources and Connections",
+      "category": "Awesome Lists & Resource Collections",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 54,
+      "forks": 7,
+      "updated_at": "2026-12-31T14:16:47Z",
+      "source": "github_repo_search:bangla in:name,description,readme,github_repo_search:topic:bangla,github_repo_search:bangladesh in:name,description,readme",
+      "owner_location": "Bangladesh",
+      "ai_scores": {
+        "relevance": 4.5,
+        "usefulness": 2.86,
+        "maturity": 2.06
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 3.342
+    },
+    {
+      "full_name": "SahinurDEV/SahinurDEV",
+      "name": "SahinurDEV",
+      "html_url": "https://github.com/SahinurDEV/SahinurDEV",
+      "description": "Profile README for Sahinur Islam (SahinurDEV)",
+      "category": "Other FOSS Projects",
+      "license": {
+        "key": "mit",
+        "spdx_id": "MIT"
+      },
+      "stars": 25,
+      "forks": 14,
+      "updated_at": "2026-11-06T20:41:11Z",
+      "source": "github_repo_search:topic:bangladesh",
+      "owner_location": "Rangpur, Bangladesh",
+      "ai_scores": {
+        "relevance": 4.5,
+        "usefulness": 2.67,
+        "maturity": 2.12
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 3.2695
     },
     {
       "full_name": "htr-tech/zphisher",
@@ -2292,9 +2545,9 @@
         "key": "gpl-3.0",
         "spdx_id": "GPL-3.0"
       },
-      "stars": 15802,
-      "forks": 5959,
-      "updated_at": "2026-04-23T09:34:00Z",
+      "stars": 17665,
+      "forks": 6529,
+      "updated_at": "2027-01-01T05:50:19Z",
       "source": "github_user_location:htr-tech",
       "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
@@ -2306,43 +2559,20 @@
       "rank_score": 3.225
     },
     {
-      "full_name": "codewithsadee/vcard-personal-portfolio",
-      "name": "vcard-personal-portfolio",
-      "html_url": "https://github.com/codewithsadee/vcard-personal-portfolio",
-      "description": "vCard is a fully responsive personal portfolio website, responsive for all devices.",
+      "full_name": "KasRoudra/PyPhisher",
+      "name": "PyPhisher",
+      "html_url": "https://github.com/KasRoudra/PyPhisher",
+      "description": "Easy to use phishing tool with 77 website templates. Author is not responsible for any misuse.",
       "category": "Web Applications",
       "license": {
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 7783,
-      "forks": 4244,
-      "updated_at": "2026-04-23T08:14:04Z",
-      "source": "github_user_location:codewithsadee",
-      "owner_location": "Bangladesh",
-      "ai_scores": {
-        "relevance": 2.0,
-        "usefulness": 4.5,
-        "maturity": 3.5
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 3.225
-    },
-    {
-      "full_name": "codewithsadee/grilli",
-      "name": "grilli",
-      "html_url": "https://github.com/codewithsadee/grilli",
-      "description": "Grilli is a fully responsive restaurant website, Responsive for all devices, build using HTML, CSS, and JavaScript.",
-      "category": "Web Applications",
-      "license": {
-        "key": "mit",
-        "spdx_id": "MIT"
-      },
-      "stars": 541,
-      "forks": 290,
-      "updated_at": "2026-04-22T17:12:33Z",
-      "source": "github_user_location:codewithsadee",
-      "owner_location": "Bangladesh",
+      "stars": 2794,
+      "forks": 583,
+      "updated_at": "2026-12-22T10:34:55Z",
+      "source": "github_user_location:KasRoudra",
+      "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
         "usefulness": 4.5,
@@ -2361,9 +2591,9 @@
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 1119,
-      "forks": 185,
-      "updated_at": "2026-02-24T07:28:12Z",
+      "stars": 1110,
+      "forks": 183,
+      "updated_at": "2026-12-21T10:02:08Z",
       "source": "github_user_location:KasRoudra",
       "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
@@ -2372,7 +2602,7 @@
         "maturity": 3.5
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 3.223
+      "rank_score": 3.225
     },
     {
       "full_name": "KasRoudra/MaxPhisher",
@@ -2384,9 +2614,9 @@
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 998,
-      "forks": 209,
-      "updated_at": "2026-02-24T07:28:14Z",
+      "stars": 984,
+      "forks": 206,
+      "updated_at": "2026-12-18T13:53:52Z",
       "source": "github_user_location:KasRoudra",
       "owner_location": "Dhaka, Bangladesh",
       "ai_scores": {
@@ -2395,76 +2625,76 @@
         "maturity": 3.5
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 3.223
+      "rank_score": 3.225
     },
     {
-      "full_name": "bauripalash/pankti",
-      "name": "pankti",
-      "html_url": "https://github.com/bauripalash/pankti",
-      "description": "Pankti Programming Language, A Practical Bengali Programming Language",
-      "category": "Other FOSS Projects",
-      "license": {
-        "key": "mpl-2.0",
-        "spdx_id": "MPL-2.0"
-      },
-      "stars": 15,
-      "forks": 2,
-      "updated_at": "2026-04-22T12:51:59Z",
-      "source": "github_repo_search:topic:bangla",
-      "owner_location": "India",
-      "ai_scores": {
-        "relevance": 4.5,
-        "usefulness": 2.6,
-        "maturity": 2.02
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 3.204
-    },
-    {
-      "full_name": "SagarBiswas-MultiHAT/infosec-vocabulary",
-      "name": "infosec-vocabulary",
-      "html_url": "https://github.com/SagarBiswas-MultiHAT/infosec-vocabulary",
-      "description": "infosec-vocabulary is a bilingual (English ↔ Bangla) cybersecurity glossary with concise definitions, synonyms, real-world examples, and short educational notes for each term. Alphabetized and workshop‑friendly, it’s ideal for learners, translators, SOC trainees, and security educators; docs-ready and GitHub Pages compatible.",
-      "category": "Awesome Lists & Resource Collections",
+      "full_name": "codewithsadee/grilli",
+      "name": "grilli",
+      "html_url": "https://github.com/codewithsadee/grilli",
+      "description": "Grilli is a fully responsive restaurant website, Responsive for all devices, build using HTML, CSS, and JavaScript.",
+      "category": "Web Applications",
       "license": {
         "key": "mit",
         "spdx_id": "MIT"
       },
-      "stars": 16,
-      "forks": 0,
-      "updated_at": "2026-03-30T04:19:54Z",
-      "source": "github_repo_search:topic:bangla",
-      "owner_location": "Dhaka, Bangladesh.",
-      "ai_scores": {
-        "relevance": 4.5,
-        "usefulness": 2.61,
-        "maturity": 2.0
-      },
-      "ai_notes": "heuristic fallback",
-      "rank_score": 3.2005
-    },
-    {
-      "full_name": "hasinhayder/hydra",
-      "name": "hydra",
-      "html_url": "https://github.com/hasinhayder/hydra",
-      "description": "Hydra is a zero-config API boilerplate with Laravel 10x + Laravel Sanctum that comes with an excellent user and role management API out of the box",
-      "category": "Developer Tools & Libraries",
-      "license": {
-        "key": "mit",
-        "spdx_id": "MIT"
-      },
-      "stars": 936,
-      "forks": 163,
-      "updated_at": "2026-04-16T08:09:57Z",
-      "source": "github_user_location:hasinhayder",
-      "owner_location": "Dhaka, Bangladesh",
+      "stars": 589,
+      "forks": 319,
+      "updated_at": "2026-12-29T08:47:46Z",
+      "source": "github_user_location:codewithsadee",
+      "owner_location": "Bangladesh",
       "ai_scores": {
         "relevance": 2.0,
         "usefulness": 4.5,
-        "maturity": 3.36
+        "maturity": 3.5
       },
       "ai_notes": "heuristic fallback",
-      "rank_score": 3.197
+      "rank_score": 3.225
+    },
+    {
+      "full_name": "itsmebillah/headquarter",
+      "name": "headquarter",
+      "html_url": "https://github.com/itsmebillah/headquarter",
+      "description": "Headquarter by B-Tech: manage Muse, ChatGPT, Gemini, Claude and more AI accounts in one app. Group chat, manager AI, PC control, sync across devices.",
+      "category": "Mobile Apps",
+      "license": {
+        "key": "apache-2.0",
+        "spdx_id": "Apache-2.0"
+      },
+      "stars": 11,
+      "forks": 11,
+      "updated_at": "2027-01-01T09:50:33Z",
+      "source": "github_repo_search:topic:bangladesh",
+      "owner_location": "Dhaka, Bangladesh",
+      "ai_scores": {
+        "relevance": 4.5,
+        "usefulness": 2.57,
+        "maturity": 2.09
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 3.2155
+    },
+    {
+      "full_name": "jummania/Bangladesh-Geo",
+      "name": "Bangladesh-Geo",
+      "html_url": "https://github.com/jummania/Bangladesh-Geo",
+      "description": "Bangladesh Geo — 90,049 villages, divisions, districts, upazilas, unions, thanas, postcodes and mass graves, plus mouzas, rivers, schools, hospitals, banks, hatbazars and more: 359,482 records across 42 tables. Bilingual relational dataset with free API and UI.",
+      "category": "Awesome Lists & Resource Collections",
+      "license": {
+        "key": "apache-2.0",
+        "spdx_id": "Apache-2.0"
+      },
+      "stars": 14,
+      "forks": 5,
+      "updated_at": "2026-12-29T08:22:42Z",
+      "source": "github_repo_search:topic:bangladesh",
+      "owner_location": "Dhaka, Bangladesh",
+      "ai_scores": {
+        "relevance": 4.5,
+        "usefulness": 2.59,
+        "maturity": 2.04
+      },
+      "ai_notes": "heuristic fallback",
+      "rank_score": 3.2075
     }
   ]
 }
